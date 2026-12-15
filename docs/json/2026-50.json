@@ -1,0 +1,1411 @@
+{
+  "project": "it.wikipedia",
+  "access": "all-access",
+  "year": 2026,
+  "week": 50,
+  "start_date": "2026-12-07",
+  "end_date": "2026-12-13",
+  "days": [
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-13"
+  ],
+  "available_days": [
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-13"
+  ],
+  "complete": true,
+  "missing_days": [],
+  "total_articles": 2873,
+  "articles": [
+    {
+      "rank": 1,
+      "article": "Rossella_Izzo",
+      "views": 99048,
+      "daily_views": [
+        {
+          "date": "2026-12-07",
+          "views": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0
+        },
+        {
+          "date": "2026-12-09",
+          "views": 23234
+        },
+        {
+          "date": "2026-12-10",
+          "views": 50578
+        },
+        {
+          "date": "2026-12-11",
+          "views": 13741
+        },
+        {
+          "date": "2026-12-12",
+          "views": 8901
+        },
+        {
+          "date": "2026-12-13",
+          "views": 2594
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=Rossella%20Izzo&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/07/2026,cd_max:12/13/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-07&end=2026-12-13&pages=Rossella_Izzo",
+      "article_url": "https://it.wikipedia.org/wiki/Rossella_Izzo",
+      "description": "Doppiatrice e regista, voce italiana di Meryl Streep, muore a 73 anni; la notizia viene diffusa il 9 dicembre.",
+      "description_source": "openai",
+      "image_filename": "",
+      "image_url": "",
+      "image_commons_url": "",
+      "image_license": "",
+      "image_copyrighted": "",
+      "description_model": "gpt-6.1-terra"
+    },
+    {
+      "rank": 2,
+      "article": "Romano_Floriani_Mussolini",
+      "views": 97350,
+      "daily_views": [
+        {
+          "date": "2026-12-07",
+          "views": 34745
+        },
+        {
+          "date": "2026-12-08",
+          "views": 19491
+        },
+        {
+          "date": "2026-12-09",
+          "views": 8684
+        },
+        {
+          "date": "2026-12-10",
+          "views": 5519
+        },
+        {
+          "date": "2026-12-11",
+          "views": 4064
+        },
+        {
+          "date": "2026-12-12",
+          "views": 5130
+        },
+        {
+          "date": "2026-12-13",
+          "views": 19717
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=Romano%20Floriani%20Mussolini&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/07/2026,cd_max:12/13/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-07&end=2026-12-13&pages=Romano_Floriani_Mussolini",
+      "article_url": "https://it.wikipedia.org/wiki/Romano_Floriani_Mussolini",
+      "description": "Calciatore della Lazio, dopo un suo gol all'Olimpico il 7 dicembre si discute dei cori e dei saluti romani dei tifosi.",
+      "description_source": "openai",
+      "image_filename": "",
+      "image_url": "",
+      "image_commons_url": "",
+      "image_license": "",
+      "image_copyrighted": "",
+      "description_model": "gpt-6.1-terra"
+    },
+    {
+      "rank": 3,
+      "article": "Maria_Callas",
+      "views": 94632,
+      "daily_views": [
+        {
+          "date": "2026-12-07",
+          "views": 70797
+        },
+        {
+          "date": "2026-12-08",
+          "views": 13231
+        },
+        {
+          "date": "2026-12-09",
+          "views": 3320
+        },
+        {
+          "date": "2026-12-10",
+          "views": 2155
+        },
+        {
+          "date": "2026-12-11",
+          "views": 1594
+        },
+        {
+          "date": "2026-12-12",
+          "views": 1791
+        },
+        {
+          "date": "2026-12-13",
+          "views": 1744
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=Maria%20Callas&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/07/2026,cd_max:12/13/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-07&end=2026-12-13&pages=Maria_Callas",
+      "article_url": "https://it.wikipedia.org/wiki/Maria_Callas",
+      "description": "Soprano di origine greca, è interpretata da Angelina Jolie nel film Maria, trasmesso dalla Rai il 7 dicembre.",
+      "description_source": "openai",
+      "image_filename": "Maria_Callas_1958.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Maria_Callas_1958.jpg/1280px-Maria_Callas_1958.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "image_commons_url": "https://commons.wikimedia.org/wiki/File:Maria_Callas_1958.jpg",
+      "image_license": "Public domain",
+      "image_copyrighted": "False",
+      "description_model": "gpt-6.1-terra"
+    },
+    {
+      "rank": 4,
+      "article": "Mariasole_Pollio",
+      "views": 81859,
+      "daily_views": [
+        {
+          "date": "2026-12-07",
+          "views": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 1528
+        },
+        {
+          "date": "2026-12-09",
+          "views": 1510
+        },
+        {
+          "date": "2026-12-10",
+          "views": 14631
+        },
+        {
+          "date": "2026-12-11",
+          "views": 39652
+        },
+        {
+          "date": "2026-12-12",
+          "views": 18794
+        },
+        {
+          "date": "2026-12-13",
+          "views": 5744
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=Mariasole%20Pollio&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/07/2026,cd_max:12/13/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-07&end=2026-12-13&pages=Mariasole_Pollio",
+      "article_url": "https://it.wikipedia.org/wiki/Mariasole_Pollio",
+      "description": "Attrice e conduttrice italiana, l'11 dicembre affianca Stefano De Martino a Sarà Sanremo su Rai 1.",
+      "description_source": "openai",
+      "image_filename": "Mariasole_Pollio_Déluge.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Mariasole_Pollio_D%C3%A9luge.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "image_commons_url": "https://commons.wikimedia.org/wiki/File:Mariasole_Pollio_D%C3%A9luge.jpg",
+      "image_license": "CC BY 3.0",
+      "image_copyrighted": "True",
+      "description_model": "gpt-6.1-terra"
+    },
+    {
+      "rank": 5,
+      "article": "Franco_Freda",
+      "views": 67088,
+      "daily_views": [
+        {
+          "date": "2026-12-07",
+          "views": 34101
+        },
+        {
+          "date": "2026-12-08",
+          "views": 17228
+        },
+        {
+          "date": "2026-12-09",
+          "views": 5897
+        },
+        {
+          "date": "2026-12-10",
+          "views": 3375
+        },
+        {
+          "date": "2026-12-11",
+          "views": 2153
+        },
+        {
+          "date": "2026-12-12",
+          "views": 2874
+        },
+        {
+          "date": "2026-12-13",
+          "views": 1460
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=Franco%20Freda&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/07/2026,cd_max:12/13/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-07&end=2026-12-13&pages=Franco_Freda",
+      "article_url": "https://it.wikipedia.org/wiki/Franco_Freda",
+      "description": "Esponente del neofascismo italiano, processato e assolto per la strage di piazza Fontana, muore a 85 anni; la notizia è diffusa il 7 dicembre.",
+      "description_source": "openai",
+      "image_filename": "Freda_all'Isola_del_Giglio_(headshot).tif",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Freda_all%27Isola_del_Giglio_%28headshot%29.tif/lossy-page1-500px-Freda_all%27Isola_del_Giglio_%28headshot%29.tif.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "image_commons_url": "https://commons.wikimedia.org/wiki/File:Freda_all%27Isola_del_Giglio_(headshot).tif",
+      "image_license": "Public domain",
+      "image_copyrighted": "False",
+      "description_model": "gpt-6.1-terra"
+    },
+    {
+      "rank": 6,
+      "article": "Atreju_(manifestazione)",
+      "views": 65108,
+      "daily_views": [
+        {
+          "date": "2026-12-07",
+          "views": 16631
+        },
+        {
+          "date": "2026-12-08",
+          "views": 7058
+        },
+        {
+          "date": "2026-12-09",
+          "views": 5022
+        },
+        {
+          "date": "2026-12-10",
+          "views": 5724
+        },
+        {
+          "date": "2026-12-11",
+          "views": 6539
+        },
+        {
+          "date": "2026-12-12",
+          "views": 9500
+        },
+        {
+          "date": "2026-12-13",
+          "views": 14634
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=Atreju%20%28manifestazione%29&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/07/2026,cd_max:12/13/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-07&end=2026-12-13&pages=Atreju_(manifestazione)",
+      "article_url": "https://it.wikipedia.org/wiki/Atreju_(manifestazione)",
+      "description": "La festa di Fratelli d'Italia inizia il 4 dicembre al Circo Massimo di Roma.",
+      "description_source": "openai",
+      "image_filename": "ATREJUMELONI17122023_258A.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/ATREJUMELONI17122023_258A.jpg/1280px-ATREJUMELONI17122023_258A.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "image_commons_url": "https://commons.wikimedia.org/wiki/File:ATREJUMELONI17122023_258A.jpg",
+      "image_license": "CC BY-SA 4.0",
+      "image_copyrighted": "True",
+      "description_model": "gpt-6.1-terra"
+    },
+    {
+      "rank": 7,
+      "article": "Nicolò_Tresoldi",
+      "views": 51388,
+      "daily_views": [
+        {
+          "date": "2026-12-07",
+          "views": 1791
+        },
+        {
+          "date": "2026-12-08",
+          "views": 28655
+        },
+        {
+          "date": "2026-12-09",
+          "views": 14255
+        },
+        {
+          "date": "2026-12-10",
+          "views": 3661
+        },
+        {
+          "date": "2026-12-11",
+          "views": 1506
+        },
+        {
+          "date": "2026-12-12",
+          "views": 779
+        },
+        {
+          "date": "2026-12-13",
+          "views": 741
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=Nicol%C3%B2%20Tresoldi&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/07/2026,cd_max:12/13/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-07&end=2026-12-13&pages=Nicol%C3%B2_Tresoldi",
+      "article_url": "https://it.wikipedia.org/wiki/Nicol%C3%B2_Tresoldi",
+      "description": "Attaccante italo-tedesco del Club Brugge, l'8 dicembre affronta il Napoli in Champions League.",
+      "description_source": "openai",
+      "image_filename": "",
+      "image_url": "",
+      "image_commons_url": "",
+      "image_license": "",
+      "image_copyrighted": "",
+      "description_model": "gpt-6.1-terra"
+    },
+    {
+      "rank": 8,
+      "article": "Santa_Lucia",
+      "views": 51181,
+      "daily_views": [
+        {
+          "date": "2026-12-07",
+          "views": 1017
+        },
+        {
+          "date": "2026-12-08",
+          "views": 1148
+        },
+        {
+          "date": "2026-12-09",
+          "views": 1243
+        },
+        {
+          "date": "2026-12-10",
+          "views": 1652
+        },
+        {
+          "date": "2026-12-11",
+          "views": 2743
+        },
+        {
+          "date": "2026-12-12",
+          "views": 9859
+        },
+        {
+          "date": "2026-12-13",
+          "views": 33519
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=Santa%20Lucia&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/07/2026,cd_max:12/13/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-07&end=2026-12-13&pages=Santa_Lucia",
+      "article_url": "https://it.wikipedia.org/wiki/Santa_Lucia",
+      "description": "Martire cristiana uccisa nel 304, viene celebrata il 13 dicembre.",
+      "description_source": "openai",
+      "image_filename": "Santa_Lucia,_Jacopo_Palma_il_Giovane,_Chiesa_dei_SS._Geremia_e_Lucia,_Venezia.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Santa_Lucia%2C_Jacopo_Palma_il_Giovane%2C_Chiesa_dei_SS._Geremia_e_Lucia%2C_Venezia.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "image_commons_url": "https://commons.wikimedia.org/wiki/File:Santa_Lucia%2C_Jacopo_Palma_il_Giovane%2C_Chiesa_dei_SS._Geremia_e_Lucia%2C_Venezia.jpg",
+      "image_license": "Public domain",
+      "image_copyrighted": "False",
+      "description_model": "gpt-6.1-terra"
+    },
+    {
+      "rank": 9,
+      "article": "Frank_Miller",
+      "views": 51146,
+      "daily_views": [
+        {
+          "date": "2026-12-07",
+          "views": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 30583
+        },
+        {
+          "date": "2026-12-09",
+          "views": 14782
+        },
+        {
+          "date": "2026-12-10",
+          "views": 3491
+        },
+        {
+          "date": "2026-12-11",
+          "views": 1445
+        },
+        {
+          "date": "2026-12-12",
+          "views": 845
+        },
+        {
+          "date": "2026-12-13",
+          "views": 0
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=Frank%20Miller&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/07/2026,cd_max:12/13/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-07&end=2026-12-13&pages=Frank_Miller",
+      "article_url": "https://it.wikipedia.org/wiki/Frank_Miller",
+      "description": "Fumettista statunitense, autore di Sin City e 300, muore a 69 anni; la notizia viene diffusa l'8 dicembre.",
+      "description_source": "openai",
+      "image_filename": "FrankMiller_JimLee_DC's_2018PopUpShop2.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/FrankMiller_JimLee_DC%27s_2018PopUpShop2.jpg/1280px-FrankMiller_JimLee_DC%27s_2018PopUpShop2.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "image_commons_url": "https://commons.wikimedia.org/wiki/File:FrankMiller_JimLee_DC%27s_2018PopUpShop2.jpg",
+      "image_license": "CC BY 2.0",
+      "image_copyrighted": "True",
+      "description_model": "gpt-6.1-terra"
+    },
+    {
+      "rank": 10,
+      "article": "Otello",
+      "views": 50283,
+      "daily_views": [
+        {
+          "date": "2026-12-07",
+          "views": 42584
+        },
+        {
+          "date": "2026-12-08",
+          "views": 5721
+        },
+        {
+          "date": "2026-12-09",
+          "views": 1397
+        },
+        {
+          "date": "2026-12-10",
+          "views": 581
+        },
+        {
+          "date": "2026-12-11",
+          "views": 0
+        },
+        {
+          "date": "2026-12-12",
+          "views": 0
+        },
+        {
+          "date": "2026-12-13",
+          "views": 0
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=Otello&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/07/2026,cd_max:12/13/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-07&end=2026-12-13&pages=Otello",
+      "article_url": "https://it.wikipedia.org/wiki/Otello",
+      "description": "Tragedia di Shakespeare da cui è tratta l'opera di Verdi che inaugura la stagione della Scala il 7 dicembre.",
+      "description_source": "openai",
+      "image_filename": "Othello_and_Desdemona_in_Venice_by_Théodore_Chassériau.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Othello_and_Desdemona_in_Venice_by_Th%C3%A9odore_Chass%C3%A9riau.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "image_commons_url": "https://commons.wikimedia.org/wiki/File:Othello_and_Desdemona_in_Venice_by_Th%C3%A9odore_Chass%C3%A9riau.jpg",
+      "image_license": "Public domain",
+      "image_copyrighted": "False",
+      "description_model": "gpt-6.1-terra"
+    },
+    {
+      "rank": 11,
+      "article": "Rai",
+      "views": 49344,
+      "daily_views": [
+        {
+          "date": "2026-12-07",
+          "views": 7219
+        },
+        {
+          "date": "2026-12-08",
+          "views": 7325
+        },
+        {
+          "date": "2026-12-09",
+          "views": 6915
+        },
+        {
+          "date": "2026-12-10",
+          "views": 6861
+        },
+        {
+          "date": "2026-12-11",
+          "views": 7243
+        },
+        {
+          "date": "2026-12-12",
+          "views": 6619
+        },
+        {
+          "date": "2026-12-13",
+          "views": 7162
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=Rai&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/07/2026,cd_max:12/13/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-07&end=2026-12-13&pages=Rai",
+      "article_url": "https://it.wikipedia.org/wiki/Rai",
+      "description": "Il servizio radiotelevisivo pubblico è in classifica per la quattordicesima settimana consecutiva, senza picchi di rilievo.",
+      "description_source": "openai",
+      "image_filename": "Logo_of_RAI_(2016).svg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Logo_of_RAI_%282016%29.svg/1280px-Logo_of_RAI_%282016%29.svg.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "image_commons_url": "https://commons.wikimedia.org/wiki/File:Logo_of_RAI_(2016).svg",
+      "image_license": "Public domain",
+      "image_copyrighted": "False",
+      "description_model": "gpt-6.1-terra"
+    },
+    {
+      "rank": 12,
+      "article": "Otello_(Verdi)",
+      "views": 49215,
+      "daily_views": [
+        {
+          "date": "2026-12-07",
+          "views": 39857
+        },
+        {
+          "date": "2026-12-08",
+          "views": 6877
+        },
+        {
+          "date": "2026-12-09",
+          "views": 1669
+        },
+        {
+          "date": "2026-12-10",
+          "views": 812
+        },
+        {
+          "date": "2026-12-11",
+          "views": 0
+        },
+        {
+          "date": "2026-12-12",
+          "views": 0
+        },
+        {
+          "date": "2026-12-13",
+          "views": 0
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=Otello%20%28Verdi%29&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/07/2026,cd_max:12/13/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-07&end=2026-12-13&pages=Otello_(Verdi)",
+      "article_url": "https://it.wikipedia.org/wiki/Otello_(Verdi)",
+      "description": "L'opera di Giuseppe Verdi inaugura il 7 dicembre la stagione del Teatro alla Scala di Milano.",
+      "description_source": "openai",
+      "image_filename": "Francesco_Tamagno_as_Otello_1887_-_Sadie_1992_4p639.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Francesco_Tamagno_as_Otello_1887_-_Sadie_1992_4p639.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "image_commons_url": "https://commons.wikimedia.org/wiki/File:Francesco_Tamagno_as_Otello_1887_-_Sadie_1992_4p639.jpg",
+      "image_license": "Public domain",
+      "image_copyrighted": "False",
+      "description_model": "gpt-6.1-terra"
+    },
+    {
+      "rank": 13,
+      "article": "Omicidio_di_JonBenét_Ramsey",
+      "views": 47660,
+      "daily_views": [
+        {
+          "date": "2026-12-07",
+          "views": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0
+        },
+        {
+          "date": "2026-12-09",
+          "views": 0
+        },
+        {
+          "date": "2026-12-10",
+          "views": 5753
+        },
+        {
+          "date": "2026-12-11",
+          "views": 8287
+        },
+        {
+          "date": "2026-12-12",
+          "views": 13338
+        },
+        {
+          "date": "2026-12-13",
+          "views": 20282
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=Omicidio%20di%20JonBen%C3%A9t%20Ramsey&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/07/2026,cd_max:12/13/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-07&end=2026-12-13&pages=Omicidio_di_JonBen%C3%A9t_Ramsey",
+      "article_url": "https://it.wikipedia.org/wiki/Omicidio_di_JonBen%C3%A9t_Ramsey",
+      "description": "L'omicidio irrisolto della bambina americana nel 1996 è raccontato in una serie distribuita su Netflix dal 10 dicembre.",
+      "description_source": "openai",
+      "image_filename": "JonBenét_Ramsey_grave.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/05/JonBen%C3%A9t_Ramsey_grave.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "image_commons_url": "https://commons.wikimedia.org/wiki/File:JonBen%C3%A9t_Ramsey_grave.jpg",
+      "image_license": "CC BY-SA 3.0",
+      "image_copyrighted": "True",
+      "description_model": "gpt-6.1-terra"
+    },
+    {
+      "rank": 14,
+      "article": "Dario_Amodei",
+      "views": 43797,
+      "daily_views": [
+        {
+          "date": "2026-12-07",
+          "views": 1015
+        },
+        {
+          "date": "2026-12-08",
+          "views": 1286
+        },
+        {
+          "date": "2026-12-09",
+          "views": 0
+        },
+        {
+          "date": "2026-12-10",
+          "views": 21139
+        },
+        {
+          "date": "2026-12-11",
+          "views": 12449
+        },
+        {
+          "date": "2026-12-12",
+          "views": 4932
+        },
+        {
+          "date": "2026-12-13",
+          "views": 2976
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=Dario%20Amodei&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/07/2026,cd_max:12/13/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-07&end=2026-12-13&pages=Dario_Amodei",
+      "article_url": "https://it.wikipedia.org/wiki/Dario_Amodei",
+      "description": "Imprenditore statunitense e amministratore delegato di Anthropic, il 10 dicembre è nominato persona dell'anno da Time.",
+      "description_source": "openai",
+      "image_filename": "Dario_Amodei_at_TechCrunch_Disrupt_2023_01_(cropped).jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Dario_Amodei_at_TechCrunch_Disrupt_2023_01_%28cropped%29.jpg/1280px-Dario_Amodei_at_TechCrunch_Disrupt_2023_01_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "image_commons_url": "https://commons.wikimedia.org/wiki/File:Dario_Amodei_at_TechCrunch_Disrupt_2023_01_(cropped).jpg",
+      "image_license": "CC BY 2.0",
+      "image_copyrighted": "True",
+      "description_model": "gpt-6.1-terra"
+    },
+    {
+      "rank": 15,
+      "article": "Jalisse",
+      "views": 41302,
+      "daily_views": [
+        {
+          "date": "2026-12-07",
+          "views": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0
+        },
+        {
+          "date": "2026-12-09",
+          "views": 0
+        },
+        {
+          "date": "2026-12-10",
+          "views": 0
+        },
+        {
+          "date": "2026-12-11",
+          "views": 10400
+        },
+        {
+          "date": "2026-12-12",
+          "views": 20798
+        },
+        {
+          "date": "2026-12-13",
+          "views": 10104
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=Jalisse&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/07/2026,cd_max:12/13/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-07&end=2026-12-13&pages=Jalisse",
+      "article_url": "https://it.wikipedia.org/wiki/Jalisse",
+      "description": "Duo musicale italiano vincitore di Sanremo nel 1997, l'11 dicembre viene annunciato il suo ritorno in gara al Festival di Sanremo 2027.",
+      "description_source": "openai",
+      "image_filename": "Jalisse_-_Festival_di_Sanremo_1997.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/it/thumb/a/a3/Jalisse_-_Festival_di_Sanremo_1997.jpg/1280px-Jalisse_-_Festival_di_Sanremo_1997.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "image_commons_url": "https://commons.wikimedia.org/wiki/File:Jalisse_-_Festival_di_Sanremo_1997.jpg",
+      "image_license": "",
+      "image_copyrighted": "",
+      "description_model": "gpt-6.1-terra"
+    },
+    {
+      "rank": 16,
+      "article": "Festival_di_Sanremo_2027",
+      "views": 40994,
+      "daily_views": [
+        {
+          "date": "2026-12-07",
+          "views": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0
+        },
+        {
+          "date": "2026-12-09",
+          "views": 0
+        },
+        {
+          "date": "2026-12-10",
+          "views": 0
+        },
+        {
+          "date": "2026-12-11",
+          "views": 8611
+        },
+        {
+          "date": "2026-12-12",
+          "views": 22284
+        },
+        {
+          "date": "2026-12-13",
+          "views": 10099
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=Festival%20di%20Sanremo%202027&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/07/2026,cd_max:12/13/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-07&end=2026-12-13&pages=Festival_di_Sanremo_2027",
+      "article_url": "https://it.wikipedia.org/wiki/Festival_di_Sanremo_2027",
+      "description": "L'11 dicembre a Sarà Sanremo su Rai 1 vengono annunciati gli artisti e le canzoni in gara.",
+      "description_source": "openai",
+      "image_filename": "Sanremo77.png",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Sanremo77.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "image_commons_url": "https://commons.wikimedia.org/wiki/File:Sanremo77.png",
+      "image_license": "Public domain",
+      "image_copyrighted": "False",
+      "description_model": "gpt-6.1-terra"
+    },
+    {
+      "rank": 17,
+      "article": "Daniele_Franceschini",
+      "views": 38587,
+      "daily_views": [
+        {
+          "date": "2026-12-07",
+          "views": 1022
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0
+        },
+        {
+          "date": "2026-12-09",
+          "views": 0
+        },
+        {
+          "date": "2026-12-10",
+          "views": 4529
+        },
+        {
+          "date": "2026-12-11",
+          "views": 1978
+        },
+        {
+          "date": "2026-12-12",
+          "views": 746
+        },
+        {
+          "date": "2026-12-13",
+          "views": 30312
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=Daniele%20Franceschini&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/07/2026,cd_max:12/13/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-07&end=2026-12-13&pages=Daniele_Franceschini",
+      "article_url": "https://it.wikipedia.org/wiki/Daniele_Franceschini",
+      "description": "Allenatore dell'Italia Under 17, il 13 dicembre vince il Mondiale battendo la Spagna in finale.",
+      "description_source": "openai",
+      "image_filename": "Daniele_Franceschini.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Daniele_Franceschini.jpg/1280px-Daniele_Franceschini.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "image_commons_url": "https://commons.wikimedia.org/wiki/File:Daniele_Franceschini.jpg",
+      "image_license": "CC BY 3.0",
+      "image_copyrighted": "True",
+      "description_model": "gpt-6.1-terra"
+    },
+    {
+      "rank": 18,
+      "article": "Miguel_Bosé",
+      "views": 38308,
+      "daily_views": [
+        {
+          "date": "2026-12-07",
+          "views": 25680
+        },
+        {
+          "date": "2026-12-08",
+          "views": 6270
+        },
+        {
+          "date": "2026-12-09",
+          "views": 1648
+        },
+        {
+          "date": "2026-12-10",
+          "views": 1204
+        },
+        {
+          "date": "2026-12-11",
+          "views": 1190
+        },
+        {
+          "date": "2026-12-12",
+          "views": 1194
+        },
+        {
+          "date": "2026-12-13",
+          "views": 1122
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=Miguel%20Bos%C3%A9&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/07/2026,cd_max:12/13/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-07&end=2026-12-13&pages=Miguel_Bos%C3%A9",
+      "article_url": "https://it.wikipedia.org/wiki/Miguel_Bos%C3%A9",
+      "description": "Cantautore spagnolo, il 7 dicembre è ospite della prima puntata di This Is Me su Canale 5.",
+      "description_source": "openai",
+      "image_filename": "Miguel_Bosé_en_la_Presentación_de_la_Gala_Sida_de_2017.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Miguel_Bos%C3%A9_en_la_Presentaci%C3%B3n_de_la_Gala_Sida_de_2017.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "image_commons_url": "https://commons.wikimedia.org/wiki/File:Miguel_Bos%C3%A9_en_la_Presentaci%C3%B3n_de_la_Gala_Sida_de_2017.jpg",
+      "image_license": "CC BY 2.0",
+      "image_copyrighted": "True",
+      "description_model": "gpt-6.1-terra"
+    },
+    {
+      "rank": 19,
+      "article": "Succederà_questa_notte",
+      "views": 37379,
+      "daily_views": [
+        {
+          "date": "2026-12-07",
+          "views": 8451
+        },
+        {
+          "date": "2026-12-08",
+          "views": 9021
+        },
+        {
+          "date": "2026-12-09",
+          "views": 5083
+        },
+        {
+          "date": "2026-12-10",
+          "views": 3692
+        },
+        {
+          "date": "2026-12-11",
+          "views": 2877
+        },
+        {
+          "date": "2026-12-12",
+          "views": 3793
+        },
+        {
+          "date": "2026-12-13",
+          "views": 4462
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=Succeder%C3%A0%20questa%20notte&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/07/2026,cd_max:12/13/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-07&end=2026-12-13&pages=Succeder%C3%A0_questa_notte",
+      "article_url": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte",
+      "description": "Film diretto da Nanni Moretti, è nelle sale italiane per la seconda settimana consecutiva in classifica.",
+      "description_source": "openai",
+      "image_filename": "Succederà_questa_notte_clip.png",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/it/thumb/2/24/Succeder%C3%A0_questa_notte_clip.png/1280px-Succeder%C3%A0_questa_notte_clip.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "image_commons_url": "https://commons.wikimedia.org/wiki/File:Succeder%C3%A0_questa_notte_clip.png",
+      "image_license": "",
+      "image_copyrighted": "",
+      "description_model": "gpt-6.1-terra"
+    },
+    {
+      "rank": 20,
+      "article": "Andrea_Adorante",
+      "views": 36142,
+      "daily_views": [
+        {
+          "date": "2026-12-07",
+          "views": 19861
+        },
+        {
+          "date": "2026-12-08",
+          "views": 12133
+        },
+        {
+          "date": "2026-12-09",
+          "views": 1932
+        },
+        {
+          "date": "2026-12-10",
+          "views": 783
+        },
+        {
+          "date": "2026-12-11",
+          "views": 593
+        },
+        {
+          "date": "2026-12-12",
+          "views": 840
+        },
+        {
+          "date": "2026-12-13",
+          "views": 0
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=Andrea%20Adorante&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/07/2026,cd_max:12/13/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-07&end=2026-12-13&pages=Andrea_Adorante",
+      "article_url": "https://it.wikipedia.org/wiki/Andrea_Adorante",
+      "description": "Attaccante del Venezia, il 7 dicembre segna una doppietta nella vittoria per 2-1 contro il Sassuolo in Serie A.",
+      "description_source": "openai",
+      "image_filename": "Adorante.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Adorante.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "image_commons_url": "https://commons.wikimedia.org/wiki/File:Adorante.jpg",
+      "image_license": "CC0",
+      "image_copyrighted": "True",
+      "description_model": "gpt-6.1-terra"
+    },
+    {
+      "rank": 21,
+      "article": "Come_fratelli",
+      "views": 36063,
+      "daily_views": [
+        {
+          "date": "2026-12-07",
+          "views": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0
+        },
+        {
+          "date": "2026-12-09",
+          "views": 25293
+        },
+        {
+          "date": "2026-12-10",
+          "views": 6361
+        },
+        {
+          "date": "2026-12-11",
+          "views": 1883
+        },
+        {
+          "date": "2026-12-12",
+          "views": 1425
+        },
+        {
+          "date": "2026-12-13",
+          "views": 1101
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=Come%20fratelli&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/07/2026,cd_max:12/13/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-07&end=2026-12-13&pages=Come_fratelli",
+      "article_url": "https://it.wikipedia.org/wiki/Come_fratelli",
+      "description": "Film del 2025 diretto da Antonio Padovan, va in onda il 9 dicembre su Rai 1.",
+      "description_source": "openai",
+      "image_filename": "Come_fratelli_(film_2025).png",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/it/thumb/9/97/Come_fratelli_%28film_2025%29.png/1280px-Come_fratelli_%28film_2025%29.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "image_commons_url": "https://commons.wikimedia.org/wiki/File:Come_fratelli_(film_2025).png",
+      "image_license": "",
+      "image_copyrighted": "",
+      "description_model": "gpt-6.1-terra"
+    },
+    {
+      "rank": 22,
+      "article": "Immacolata_Concezione",
+      "views": 34433,
+      "daily_views": [
+        {
+          "date": "2026-12-07",
+          "views": 7026
+        },
+        {
+          "date": "2026-12-08",
+          "views": 23393
+        },
+        {
+          "date": "2026-12-09",
+          "views": 3144
+        },
+        {
+          "date": "2026-12-10",
+          "views": 870
+        },
+        {
+          "date": "2026-12-11",
+          "views": 0
+        },
+        {
+          "date": "2026-12-12",
+          "views": 0
+        },
+        {
+          "date": "2026-12-13",
+          "views": 0
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=Immacolata%20Concezione&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/07/2026,cd_max:12/13/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-07&end=2026-12-13&pages=Immacolata_Concezione",
+      "article_url": "https://it.wikipedia.org/wiki/Immacolata_Concezione",
+      "description": "Il dogma cattolico secondo cui Maria è concepita senza peccato originale viene celebrato l'8 dicembre.",
+      "description_source": "openai",
+      "image_filename": "Imaculada_-_Murillo.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Imaculada_-_Murillo.jpg/1280px-Imaculada_-_Murillo.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "image_commons_url": "https://commons.wikimedia.org/wiki/File:Imaculada_-_Murillo.jpg",
+      "image_license": "Public domain",
+      "image_copyrighted": "False",
+      "description_model": "gpt-6.1-terra"
+    },
+    {
+      "rank": 23,
+      "article": "Myriam_Catania",
+      "views": 34365,
+      "daily_views": [
+        {
+          "date": "2026-12-07",
+          "views": 0
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0
+        },
+        {
+          "date": "2026-12-09",
+          "views": 7542
+        },
+        {
+          "date": "2026-12-10",
+          "views": 16931
+        },
+        {
+          "date": "2026-12-11",
+          "views": 5347
+        },
+        {
+          "date": "2026-12-12",
+          "views": 3217
+        },
+        {
+          "date": "2026-12-13",
+          "views": 1328
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=Myriam%20Catania&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/07/2026,cd_max:12/13/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-07&end=2026-12-13&pages=Myriam_Catania",
+      "article_url": "https://it.wikipedia.org/wiki/Myriam_Catania",
+      "description": "Attrice e doppiatrice italiana, è figlia di Rossella Izzo, la cui morte viene annunciata il 9 dicembre.",
+      "description_source": "openai",
+      "image_filename": "",
+      "image_url": "",
+      "image_commons_url": "",
+      "image_license": "",
+      "image_copyrighted": "",
+      "description_model": "gpt-6.1-terra"
+    },
+    {
+      "rank": 24,
+      "article": "Benito_Panini",
+      "views": 34235,
+      "daily_views": [
+        {
+          "date": "2026-12-07",
+          "views": 16550
+        },
+        {
+          "date": "2026-12-08",
+          "views": 6882
+        },
+        {
+          "date": "2026-12-09",
+          "views": 4109
+        },
+        {
+          "date": "2026-12-10",
+          "views": 2109
+        },
+        {
+          "date": "2026-12-11",
+          "views": 1457
+        },
+        {
+          "date": "2026-12-12",
+          "views": 1506
+        },
+        {
+          "date": "2026-12-13",
+          "views": 1622
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=Benito%20Panini&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/07/2026,cd_max:12/13/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-07&end=2026-12-13&pages=Benito_Panini",
+      "article_url": "https://it.wikipedia.org/wiki/Benito_Panini",
+      "description": "Cofondatore delle Edizioni Panini, è raccontato nella serie La famiglia Panini, conclusa il 6 dicembre su Rai 1.",
+      "description_source": "openai",
+      "image_filename": "Benito_Panini,_ritratto.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Benito_Panini%2C_ritratto.jpg/1280px-Benito_Panini%2C_ritratto.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "image_commons_url": "https://commons.wikimedia.org/wiki/File:Benito_Panini%2C_ritratto.jpg",
+      "image_license": "Public domain",
+      "image_copyrighted": "False",
+      "description_model": "gpt-6.1-terra"
+    },
+    {
+      "rank": 25,
+      "article": "Macaulay_Culkin",
+      "views": 32161,
+      "daily_views": [
+        {
+          "date": "2026-12-07",
+          "views": 4422
+        },
+        {
+          "date": "2026-12-08",
+          "views": 13395
+        },
+        {
+          "date": "2026-12-09",
+          "views": 4781
+        },
+        {
+          "date": "2026-12-10",
+          "views": 2510
+        },
+        {
+          "date": "2026-12-11",
+          "views": 2161
+        },
+        {
+          "date": "2026-12-12",
+          "views": 2439
+        },
+        {
+          "date": "2026-12-13",
+          "views": 2453
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=Macaulay%20Culkin&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/07/2026,cd_max:12/13/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-07&end=2026-12-13&pages=Macaulay_Culkin",
+      "article_url": "https://it.wikipedia.org/wiki/Macaulay_Culkin",
+      "description": "Attore statunitense, è protagonista di Mamma, ho riperso l'aereo, in onda l'8 dicembre su Italia 1.",
+      "description_source": "openai",
+      "image_filename": "Macaulay_Culkin_-_Home_Alone_35th.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Macaulay_Culkin_-_Home_Alone_35th.jpg/1280px-Macaulay_Culkin_-_Home_Alone_35th.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "image_commons_url": "https://commons.wikimedia.org/wiki/File:Macaulay_Culkin_-_Home_Alone_35th.jpg",
+      "image_license": "CC BY 4.0",
+      "image_copyrighted": "True",
+      "description_model": "gpt-6.1-terra"
+    },
+    {
+      "rank": 26,
+      "article": "From",
+      "views": 31847,
+      "daily_views": [
+        {
+          "date": "2026-12-07",
+          "views": 5329
+        },
+        {
+          "date": "2026-12-08",
+          "views": 5522
+        },
+        {
+          "date": "2026-12-09",
+          "views": 4325
+        },
+        {
+          "date": "2026-12-10",
+          "views": 3624
+        },
+        {
+          "date": "2026-12-11",
+          "views": 3429
+        },
+        {
+          "date": "2026-12-12",
+          "views": 4253
+        },
+        {
+          "date": "2026-12-13",
+          "views": 5365
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=From&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/07/2026,cd_max:12/13/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-07&end=2026-12-13&pages=From",
+      "article_url": "https://it.wikipedia.org/wiki/From",
+      "description": "Serie televisiva statunitense ideata da John Griffin, è in classifica per la seconda settimana consecutiva senza picchi di rilievo.",
+      "description_source": "openai",
+      "image_filename": "From_(TV_series).png",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/it/thumb/5/5f/From_%28TV_series%29.png/1280px-From_%28TV_series%29.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "image_commons_url": "https://commons.wikimedia.org/wiki/File:From_(TV_series).png",
+      "image_license": "",
+      "image_copyrighted": "",
+      "description_model": "gpt-6.1-terra"
+    },
+    {
+      "rank": 27,
+      "article": "Gadi_Eisenkot",
+      "views": 31556,
+      "daily_views": [
+        {
+          "date": "2026-12-07",
+          "views": 3672
+        },
+        {
+          "date": "2026-12-08",
+          "views": 1477
+        },
+        {
+          "date": "2026-12-09",
+          "views": 1343
+        },
+        {
+          "date": "2026-12-10",
+          "views": 6779
+        },
+        {
+          "date": "2026-12-11",
+          "views": 11553
+        },
+        {
+          "date": "2026-12-12",
+          "views": 3311
+        },
+        {
+          "date": "2026-12-13",
+          "views": 3421
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=Gadi%20Eisenkot&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/07/2026,cd_max:12/13/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-07&end=2026-12-13&pages=Gadi_Eisenkot",
+      "article_url": "https://it.wikipedia.org/wiki/Gadi_Eisenkot",
+      "description": "Ex capo di stato maggiore israeliano, il 10 dicembre diventa primo ministro di Israele al posto di Benjamin Netanyahu.",
+      "description_source": "openai",
+      "image_filename": "Gadi_Eisenkot_2_(cropped).jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Gadi_Eisenkot_2_%28cropped%29.jpg/1280px-Gadi_Eisenkot_2_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "image_commons_url": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_2_(cropped).jpg",
+      "image_license": "CC BY-SA 3.0",
+      "image_copyrighted": "True",
+      "description_model": "gpt-6.1-terra"
+    },
+    {
+      "rank": 28,
+      "article": "Panini_(azienda)",
+      "views": 31135,
+      "daily_views": [
+        {
+          "date": "2026-12-07",
+          "views": 12967
+        },
+        {
+          "date": "2026-12-08",
+          "views": 6256
+        },
+        {
+          "date": "2026-12-09",
+          "views": 4280
+        },
+        {
+          "date": "2026-12-10",
+          "views": 2326
+        },
+        {
+          "date": "2026-12-11",
+          "views": 1608
+        },
+        {
+          "date": "2026-12-12",
+          "views": 1864
+        },
+        {
+          "date": "2026-12-13",
+          "views": 1834
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=Panini%20%28azienda%29&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/07/2026,cd_max:12/13/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-07&end=2026-12-13&pages=Panini_(azienda)",
+      "article_url": "https://it.wikipedia.org/wiki/Panini_(azienda)",
+      "description": "Casa editrice di figurine e fumetti, è raccontata nella serie La famiglia Panini, conclusa il 6 dicembre su Rai 1.",
+      "description_source": "openai",
+      "image_filename": "Calciatori_panini_francobollo.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/it/f/f5/Calciatori_panini_francobollo.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "image_commons_url": "https://commons.wikimedia.org/wiki/File:Calciatori_panini_francobollo.jpg",
+      "image_license": "",
+      "image_copyrighted": "",
+      "description_model": "gpt-6.1-terra"
+    },
+    {
+      "rank": 29,
+      "article": "Una_piccola_formalità",
+      "views": 31128,
+      "daily_views": [
+        {
+          "date": "2026-12-07",
+          "views": 2443
+        },
+        {
+          "date": "2026-12-08",
+          "views": 2110
+        },
+        {
+          "date": "2026-12-09",
+          "views": 1966
+        },
+        {
+          "date": "2026-12-10",
+          "views": 11125
+        },
+        {
+          "date": "2026-12-11",
+          "views": 6079
+        },
+        {
+          "date": "2026-12-12",
+          "views": 4089
+        },
+        {
+          "date": "2026-12-13",
+          "views": 3316
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=Una%20piccola%20formalit%C3%A0&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/07/2026,cd_max:12/13/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-07&end=2026-12-13&pages=Una_piccola_formalit%C3%A0",
+      "article_url": "https://it.wikipedia.org/wiki/Una_piccola_formalit%C3%A0",
+      "description": "Il 10 dicembre va in onda su Rai 1 la seconda puntata della serie con Pilar Fogliati.",
+      "description_source": "openai",
+      "image_filename": "",
+      "image_url": "",
+      "image_commons_url": "",
+      "image_license": "",
+      "image_copyrighted": "",
+      "description_model": "gpt-6.1-terra"
+    },
+    {
+      "rank": 30,
+      "article": "Roberto_Scarpinato",
+      "views": 30427,
+      "daily_views": [
+        {
+          "date": "2026-12-07",
+          "views": 1109
+        },
+        {
+          "date": "2026-12-08",
+          "views": 0
+        },
+        {
+          "date": "2026-12-09",
+          "views": 0
+        },
+        {
+          "date": "2026-12-10",
+          "views": 6640
+        },
+        {
+          "date": "2026-12-11",
+          "views": 15681
+        },
+        {
+          "date": "2026-12-12",
+          "views": 5142
+        },
+        {
+          "date": "2026-12-13",
+          "views": 1855
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=Roberto%20Scarpinato&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/07/2026,cd_max:12/13/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-07&end=2026-12-13&pages=Roberto_Scarpinato",
+      "article_url": "https://it.wikipedia.org/wiki/Roberto_Scarpinato",
+      "description": "Ex magistrato e senatore del Movimento 5 Stelle, il 10 dicembre replica alle accuse di Giorgia Meloni in Senato.",
+      "description_source": "openai",
+      "image_filename": "Roberto_Scarpinato_XIX.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Roberto_Scarpinato_XIX.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "image_commons_url": "https://commons.wikimedia.org/wiki/File:Roberto_Scarpinato_XIX.jpg",
+      "image_license": "CC BY 3.0 it",
+      "image_copyrighted": "True",
+      "description_model": "gpt-6.1-terra"
+    }
+  ]
+}
