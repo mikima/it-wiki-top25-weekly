@@ -1,0 +1,1411 @@
+{
+  "project": "it.wikipedia",
+  "access": "all-access",
+  "year": 2026,
+  "week": 51,
+  "start_date": "2026-12-14",
+  "end_date": "2026-12-20",
+  "days": [
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20"
+  ],
+  "available_days": [
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20"
+  ],
+  "complete": true,
+  "missing_days": [],
+  "total_articles": 2741,
+  "articles": [
+    {
+      "rank": 1,
+      "article": "Avengers:_Doomsday",
+      "views": 186953,
+      "daily_views": [
+        {
+          "date": "2026-12-14",
+          "views": 4985
+        },
+        {
+          "date": "2026-12-15",
+          "views": 11558
+        },
+        {
+          "date": "2026-12-16",
+          "views": 51982
+        },
+        {
+          "date": "2026-12-17",
+          "views": 37794
+        },
+        {
+          "date": "2026-12-18",
+          "views": 26836
+        },
+        {
+          "date": "2026-12-19",
+          "views": 26195
+        },
+        {
+          "date": "2026-12-20",
+          "views": 27603
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=Avengers%3A%20Doomsday&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/14/2026,cd_max:12/20/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-14&end=2026-12-20&pages=Avengers%3A_Doomsday",
+      "article_url": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
+      "description": "Film Marvel diretto da Anthony e Joe Russo, esce nei cinema italiani il 16 dicembre.",
+      "description_source": "openai",
+      "image_filename": "AvengersDoomsday.png",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/it/thumb/d/d1/AvengersDoomsday.png/1280px-AvengersDoomsday.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "image_commons_url": "https://commons.wikimedia.org/wiki/File:AvengersDoomsday.png",
+      "image_license": "",
+      "image_copyrighted": "",
+      "description_model": "gpt-6.1-terra"
+    },
+    {
+      "rank": 2,
+      "article": "Omicidio_di_JonBenét_Ramsey",
+      "views": 106852,
+      "daily_views": [
+        {
+          "date": "2026-12-14",
+          "views": 17520
+        },
+        {
+          "date": "2026-12-15",
+          "views": 15122
+        },
+        {
+          "date": "2026-12-16",
+          "views": 14475
+        },
+        {
+          "date": "2026-12-17",
+          "views": 14040
+        },
+        {
+          "date": "2026-12-18",
+          "views": 12960
+        },
+        {
+          "date": "2026-12-19",
+          "views": 15702
+        },
+        {
+          "date": "2026-12-20",
+          "views": 17033
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=Omicidio%20di%20JonBen%C3%A9t%20Ramsey&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/14/2026,cd_max:12/20/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-14&end=2026-12-20&pages=Omicidio_di_JonBen%C3%A9t_Ramsey",
+      "article_url": "https://it.wikipedia.org/wiki/Omicidio_di_JonBen%C3%A9t_Ramsey",
+      "description": "Il delitto irrisolto del 1996 è raccontato in una serie distribuita su Netflix dal 10 dicembre.",
+      "description_source": "openai",
+      "image_filename": "JonBenét_Ramsey_grave.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/05/JonBen%C3%A9t_Ramsey_grave.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "image_commons_url": "https://commons.wikimedia.org/wiki/File:JonBen%C3%A9t_Ramsey_grave.jpg",
+      "image_license": "CC BY-SA 3.0",
+      "image_copyrighted": "True",
+      "description_model": "gpt-6.1-terra"
+    },
+    {
+      "rank": 3,
+      "article": "Dune_-_Parte_tre",
+      "views": 52817,
+      "daily_views": [
+        {
+          "date": "2026-12-14",
+          "views": 2676
+        },
+        {
+          "date": "2026-12-15",
+          "views": 4162
+        },
+        {
+          "date": "2026-12-16",
+          "views": 7806
+        },
+        {
+          "date": "2026-12-17",
+          "views": 8070
+        },
+        {
+          "date": "2026-12-18",
+          "views": 8257
+        },
+        {
+          "date": "2026-12-19",
+          "views": 10167
+        },
+        {
+          "date": "2026-12-20",
+          "views": 11679
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=Dune%20-%20Parte%20tre&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/14/2026,cd_max:12/20/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-14&end=2026-12-20&pages=Dune_-_Parte_tre",
+      "article_url": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
+      "description": "Film di Denis Villeneuve, esce nei cinema italiani il 16 dicembre.",
+      "description_source": "openai",
+      "image_filename": "Dune_part_three_title_with_orange_awesome_background.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Dune_part_three_title_with_orange_awesome_background.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "image_commons_url": "https://commons.wikimedia.org/wiki/File:Dune_part_three_title_with_orange_awesome_background.jpg",
+      "image_license": "Public domain",
+      "image_copyrighted": "False",
+      "description_model": "gpt-6.1-terra"
+    },
+    {
+      "rank": 4,
+      "article": "Adriano_Galliani",
+      "views": 51250,
+      "daily_views": [
+        {
+          "date": "2026-12-14",
+          "views": 27752
+        },
+        {
+          "date": "2026-12-15",
+          "views": 11230
+        },
+        {
+          "date": "2026-12-16",
+          "views": 5993
+        },
+        {
+          "date": "2026-12-17",
+          "views": 2508
+        },
+        {
+          "date": "2026-12-18",
+          "views": 1424
+        },
+        {
+          "date": "2026-12-19",
+          "views": 1426
+        },
+        {
+          "date": "2026-12-20",
+          "views": 917
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=Adriano%20Galliani&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/14/2026,cd_max:12/20/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-14&end=2026-12-20&pages=Adriano_Galliani",
+      "article_url": "https://it.wikipedia.org/wiki/Adriano_Galliani",
+      "description": "Dirigente sportivo ed ex amministratore delegato del Milan, il 14 dicembre viene eletto presidente della FIGC, battendo Giovanni Malagò.",
+      "description_source": "openai",
+      "image_filename": "Adriano_Galliani_datisenato_2018.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Adriano_Galliani_datisenato_2018.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "image_commons_url": "https://commons.wikimedia.org/wiki/File:Adriano_Galliani_datisenato_2018.jpg",
+      "image_license": "CC BY 3.0 it",
+      "image_copyrighted": "True",
+      "description_model": "gpt-6.1-terra"
+    },
+    {
+      "rank": 5,
+      "article": "Film_del_Marvel_Cinematic_Universe",
+      "views": 44906,
+      "daily_views": [
+        {
+          "date": "2026-12-14",
+          "views": 2949
+        },
+        {
+          "date": "2026-12-15",
+          "views": 3761
+        },
+        {
+          "date": "2026-12-16",
+          "views": 7010
+        },
+        {
+          "date": "2026-12-17",
+          "views": 7599
+        },
+        {
+          "date": "2026-12-18",
+          "views": 6822
+        },
+        {
+          "date": "2026-12-19",
+          "views": 7914
+        },
+        {
+          "date": "2026-12-20",
+          "views": 8851
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=Film%20del%20Marvel%20Cinematic%20Universe&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/14/2026,cd_max:12/20/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-14&end=2026-12-20&pages=Film_del_Marvel_Cinematic_Universe",
+      "article_url": "https://it.wikipedia.org/wiki/Film_del_Marvel_Cinematic_Universe",
+      "description": "Il 16 dicembre esce al cinema Avengers: Doomsday, 39º film del Marvel Cinematic Universe.",
+      "description_source": "openai",
+      "image_filename": "Symbol_from_Marvel's_The_Avengers_logo.svg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Symbol_from_Marvel%27s_The_Avengers_logo.svg/1280px-Symbol_from_Marvel%27s_The_Avengers_logo.svg.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "image_commons_url": "https://commons.wikimedia.org/wiki/File:Symbol_from_Marvel%27s_The_Avengers_logo.svg",
+      "image_license": "Public domain",
+      "image_copyrighted": "False",
+      "description_model": "gpt-6.1-terra"
+    },
+    {
+      "rank": 6,
+      "article": "Rai",
+      "views": 44749,
+      "daily_views": [
+        {
+          "date": "2026-12-14",
+          "views": 7011
+        },
+        {
+          "date": "2026-12-15",
+          "views": 6504
+        },
+        {
+          "date": "2026-12-16",
+          "views": 6633
+        },
+        {
+          "date": "2026-12-17",
+          "views": 6442
+        },
+        {
+          "date": "2026-12-18",
+          "views": 6889
+        },
+        {
+          "date": "2026-12-19",
+          "views": 5745
+        },
+        {
+          "date": "2026-12-20",
+          "views": 5525
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=Rai&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/14/2026,cd_max:12/20/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-14&end=2026-12-20&pages=Rai",
+      "article_url": "https://it.wikipedia.org/wiki/Rai",
+      "description": "Il servizio radiotelevisivo pubblico è in classifica per la quindicesima settimana consecutiva, senza picchi di rilievo.",
+      "description_source": "openai",
+      "image_filename": "Logo_of_RAI_(2016).svg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Logo_of_RAI_%282016%29.svg/1280px-Logo_of_RAI_%282016%29.svg.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "image_commons_url": "https://commons.wikimedia.org/wiki/File:Logo_of_RAI_(2016).svg",
+      "image_license": "Public domain",
+      "image_copyrighted": "False",
+      "description_model": "gpt-6.1-terra"
+    },
+    {
+      "rank": 7,
+      "article": "Adriano_Panatta",
+      "views": 40156,
+      "daily_views": [
+        {
+          "date": "2026-12-14",
+          "views": 0
+        },
+        {
+          "date": "2026-12-15",
+          "views": 697
+        },
+        {
+          "date": "2026-12-16",
+          "views": 20430
+        },
+        {
+          "date": "2026-12-17",
+          "views": 6778
+        },
+        {
+          "date": "2026-12-18",
+          "views": 1877
+        },
+        {
+          "date": "2026-12-19",
+          "views": 1759
+        },
+        {
+          "date": "2026-12-20",
+          "views": 8615
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=Adriano%20Panatta&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/14/2026,cd_max:12/20/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-14&end=2026-12-20&pages=Adriano_Panatta",
+      "article_url": "https://it.wikipedia.org/wiki/Adriano_Panatta",
+      "description": "Ex tennista italiano, il 16 dicembre racconta la vittoria in Coppa Davis del 1976 a Una giornata particolare su LA7.",
+      "description_source": "openai",
+      "image_filename": "Panatta_1976_Milano.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Panatta_1976_Milano.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "image_commons_url": "https://commons.wikimedia.org/wiki/File:Panatta_1976_Milano.jpg",
+      "image_license": "Public domain",
+      "image_copyrighted": "False",
+      "description_model": "gpt-6.1-terra"
+    },
+    {
+      "rank": 8,
+      "article": "Nick_Woltemade",
+      "views": 39231,
+      "daily_views": [
+        {
+          "date": "2026-12-14",
+          "views": 7304
+        },
+        {
+          "date": "2026-12-15",
+          "views": 3151
+        },
+        {
+          "date": "2026-12-16",
+          "views": 967
+        },
+        {
+          "date": "2026-12-17",
+          "views": 1054
+        },
+        {
+          "date": "2026-12-18",
+          "views": 1111
+        },
+        {
+          "date": "2026-12-19",
+          "views": 11751
+        },
+        {
+          "date": "2026-12-20",
+          "views": 13893
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=Nick%20Woltemade&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/14/2026,cd_max:12/20/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-14&end=2026-12-20&pages=Nick_Woltemade",
+      "article_url": "https://it.wikipedia.org/wiki/Nick_Woltemade",
+      "description": "Attaccante tedesco della Juventus, il 19 dicembre gioca contro la Roma in Serie A.",
+      "description_source": "openai",
+      "image_filename": "Nick_Woltemade_Ecuador_v_Germany_25_June_2026-069.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Nick_Woltemade_Ecuador_v_Germany_25_June_2026-069.jpg/1280px-Nick_Woltemade_Ecuador_v_Germany_25_June_2026-069.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "image_commons_url": "https://commons.wikimedia.org/wiki/File:Nick_Woltemade_Ecuador_v_Germany_25_June_2026-069.jpg",
+      "image_license": "CC BY-SA 4.0",
+      "image_copyrighted": "True",
+      "description_model": "gpt-6.1-terra"
+    },
+    {
+      "rank": 9,
+      "article": "Il_treno_dei_bambini_(film)",
+      "views": 39078,
+      "daily_views": [
+        {
+          "date": "2026-12-14",
+          "views": 0
+        },
+        {
+          "date": "2026-12-15",
+          "views": 860
+        },
+        {
+          "date": "2026-12-16",
+          "views": 1158
+        },
+        {
+          "date": "2026-12-17",
+          "views": 1676
+        },
+        {
+          "date": "2026-12-18",
+          "views": 1744
+        },
+        {
+          "date": "2026-12-19",
+          "views": 2597
+        },
+        {
+          "date": "2026-12-20",
+          "views": 31043
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=Il%20treno%20dei%20bambini%20%28film%29&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/14/2026,cd_max:12/20/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-14&end=2026-12-20&pages=Il_treno_dei_bambini_(film)",
+      "article_url": "https://it.wikipedia.org/wiki/Il_treno_dei_bambini_(film)",
+      "description": "Film del 2024 diretto da Cristina Comencini, va in onda in prima visione televisiva il 20 dicembre su Canale 5.",
+      "description_source": "openai",
+      "image_filename": "TrenoBambini.png",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/it/thumb/6/66/TrenoBambini.png/1280px-TrenoBambini.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "image_commons_url": "https://commons.wikimedia.org/wiki/File:TrenoBambini.png",
+      "image_license": "",
+      "image_copyrighted": "",
+      "description_model": "gpt-6.1-terra"
+    },
+    {
+      "rank": 10,
+      "article": "Una_storia_più_grande_di_noi",
+      "views": 35829,
+      "daily_views": [
+        {
+          "date": "2026-12-14",
+          "views": 24452
+        },
+        {
+          "date": "2026-12-15",
+          "views": 6586
+        },
+        {
+          "date": "2026-12-16",
+          "views": 2046
+        },
+        {
+          "date": "2026-12-17",
+          "views": 1228
+        },
+        {
+          "date": "2026-12-18",
+          "views": 826
+        },
+        {
+          "date": "2026-12-19",
+          "views": 691
+        },
+        {
+          "date": "2026-12-20",
+          "views": 0
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=Una%20storia%20pi%C3%B9%20grande%20di%20noi&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/14/2026,cd_max:12/20/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-14&end=2026-12-20&pages=Una_storia_pi%C3%B9_grande_di_noi",
+      "article_url": "https://it.wikipedia.org/wiki/Una_storia_pi%C3%B9_grande_di_noi",
+      "description": "Miniserie ispirata all'impresa di Fiume, va in onda il 13 e il 14 dicembre su Rai 1.",
+      "description_source": "openai",
+      "image_filename": "",
+      "image_url": "",
+      "image_commons_url": "",
+      "image_license": "",
+      "image_copyrighted": "",
+      "description_model": "gpt-6.1-terra"
+    },
+    {
+      "rank": 11,
+      "article": "Dune_(film_2021)",
+      "views": 35337,
+      "daily_views": [
+        {
+          "date": "2026-12-14",
+          "views": 3094
+        },
+        {
+          "date": "2026-12-15",
+          "views": 3645
+        },
+        {
+          "date": "2026-12-16",
+          "views": 4524
+        },
+        {
+          "date": "2026-12-17",
+          "views": 4233
+        },
+        {
+          "date": "2026-12-18",
+          "views": 4684
+        },
+        {
+          "date": "2026-12-19",
+          "views": 6787
+        },
+        {
+          "date": "2026-12-20",
+          "views": 8370
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=Dune%20%28film%202021%29&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/14/2026,cd_max:12/20/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-14&end=2026-12-20&pages=Dune_(film_2021)",
+      "article_url": "https://it.wikipedia.org/wiki/Dune_(film_2021)",
+      "description": "Film del 2021 diretto da Denis Villeneuve, è il primo capitolo della trilogia conclusa da Dune - Parte tre, al cinema dal 16 dicembre.",
+      "description_source": "openai",
+      "image_filename": "Dune_(film_2021).png",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/it/thumb/a/a0/Dune_%28film_2021%29.png/1280px-Dune_%28film_2021%29.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "image_commons_url": "https://commons.wikimedia.org/wiki/File:Dune_(film_2021).png",
+      "image_license": "",
+      "image_copyrighted": "",
+      "description_model": "gpt-6.1-terra"
+    },
+    {
+      "rank": 12,
+      "article": "Luca_Cordero_di_Montezemolo",
+      "views": 33253,
+      "daily_views": [
+        {
+          "date": "2026-12-14",
+          "views": 683
+        },
+        {
+          "date": "2026-12-15",
+          "views": 18454
+        },
+        {
+          "date": "2026-12-16",
+          "views": 3194
+        },
+        {
+          "date": "2026-12-17",
+          "views": 795
+        },
+        {
+          "date": "2026-12-18",
+          "views": 756
+        },
+        {
+          "date": "2026-12-19",
+          "views": 0
+        },
+        {
+          "date": "2026-12-20",
+          "views": 9371
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=Luca%20Cordero%20di%20Montezemolo&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/14/2026,cd_max:12/20/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-14&end=2026-12-20&pages=Luca_Cordero_di_Montezemolo",
+      "article_url": "https://it.wikipedia.org/wiki/Luca_Cordero_di_Montezemolo",
+      "description": "Ex presidente della Ferrari, il 15 dicembre critica la gestione della scuderia dopo le dimissioni di Frédéric Vasseur.",
+      "description_source": "openai",
+      "image_filename": "Luca_Cordero_di_Montezemolo.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Luca_Cordero_di_Montezemolo.jpg/1280px-Luca_Cordero_di_Montezemolo.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "image_commons_url": "https://commons.wikimedia.org/wiki/File:Luca_Cordero_di_Montezemolo.jpg",
+      "image_license": "CC BY-SA 2.0",
+      "image_copyrighted": "True",
+      "description_model": "gpt-6.1-terra"
+    },
+    {
+      "rank": 13,
+      "article": "Festival_di_Sanremo_2027",
+      "views": 31403,
+      "daily_views": [
+        {
+          "date": "2026-12-14",
+          "views": 8488
+        },
+        {
+          "date": "2026-12-15",
+          "views": 4739
+        },
+        {
+          "date": "2026-12-16",
+          "views": 3307
+        },
+        {
+          "date": "2026-12-17",
+          "views": 3749
+        },
+        {
+          "date": "2026-12-18",
+          "views": 3776
+        },
+        {
+          "date": "2026-12-19",
+          "views": 4212
+        },
+        {
+          "date": "2026-12-20",
+          "views": 3132
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=Festival%20di%20Sanremo%202027&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/14/2026,cd_max:12/20/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-14&end=2026-12-20&pages=Festival_di_Sanremo_2027",
+      "article_url": "https://it.wikipedia.org/wiki/Festival_di_Sanremo_2027",
+      "description": "L'11 dicembre a Sarà Sanremo su Rai 1 vengono annunciati gli artisti e le canzoni in gara; il 17 si aprono le registrazioni per i biglietti.",
+      "description_source": "openai",
+      "image_filename": "Sanremo77.png",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Sanremo77.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "image_commons_url": "https://commons.wikimedia.org/wiki/File:Sanremo77.png",
+      "image_license": "Public domain",
+      "image_copyrighted": "False",
+      "description_model": "gpt-6.1-terra"
+    },
+    {
+      "rank": 14,
+      "article": "Ferzan_Özpetek",
+      "views": 29759,
+      "daily_views": [
+        {
+          "date": "2026-12-14",
+          "views": 1723
+        },
+        {
+          "date": "2026-12-15",
+          "views": 2002
+        },
+        {
+          "date": "2026-12-16",
+          "views": 1912
+        },
+        {
+          "date": "2026-12-17",
+          "views": 7811
+        },
+        {
+          "date": "2026-12-18",
+          "views": 4009
+        },
+        {
+          "date": "2026-12-19",
+          "views": 6714
+        },
+        {
+          "date": "2026-12-20",
+          "views": 5588
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=Ferzan%20%C3%96zpetek&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/14/2026,cd_max:12/20/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-14&end=2026-12-20&pages=Ferzan_%C3%96zpetek",
+      "article_url": "https://it.wikipedia.org/wiki/Ferzan_%C3%96zpetek",
+      "description": "Regista turco-italiano, il 17 dicembre è al cinema con Nella gioia e nel dolore; il 19 è ospite di Verissimo su Canale 5.",
+      "description_source": "openai",
+      "image_filename": "Ferzan_Özpetek.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Ferzan_%C3%96zpetek.jpg/1280px-Ferzan_%C3%96zpetek.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "image_commons_url": "https://commons.wikimedia.org/wiki/File:Ferzan_%C3%96zpetek.jpg",
+      "image_license": "CC BY-SA 4.0",
+      "image_copyrighted": "True",
+      "description_model": "gpt-6.1-terra"
+    },
+    {
+      "rank": 15,
+      "article": "Francesco_Acerbi",
+      "views": 29415,
+      "daily_views": [
+        {
+          "date": "2026-12-14",
+          "views": 11028
+        },
+        {
+          "date": "2026-12-15",
+          "views": 11580
+        },
+        {
+          "date": "2026-12-16",
+          "views": 3211
+        },
+        {
+          "date": "2026-12-17",
+          "views": 1255
+        },
+        {
+          "date": "2026-12-18",
+          "views": 1027
+        },
+        {
+          "date": "2026-12-19",
+          "views": 622
+        },
+        {
+          "date": "2026-12-20",
+          "views": 692
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=Francesco%20Acerbi&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/14/2026,cd_max:12/20/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-14&end=2026-12-20&pages=Francesco_Acerbi",
+      "article_url": "https://it.wikipedia.org/wiki/Francesco_Acerbi",
+      "description": "Difensore italiano, campione d'Europa con la nazionale nel 2021, annuncia il ritiro dal calcio il 14 dicembre.",
+      "description_source": "openai",
+      "image_filename": "Francesco_Acerbi_2021.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Francesco_Acerbi_2021.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "image_commons_url": "https://commons.wikimedia.org/wiki/File:Francesco_Acerbi_2021.jpg",
+      "image_license": "CC BY-SA 3.0",
+      "image_copyrighted": "True",
+      "description_model": "gpt-6.1-terra"
+    },
+    {
+      "rank": 16,
+      "article": "Marcello_Mastroianni",
+      "views": 29296,
+      "daily_views": [
+        {
+          "date": "2026-12-14",
+          "views": 0
+        },
+        {
+          "date": "2026-12-15",
+          "views": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 684
+        },
+        {
+          "date": "2026-12-17",
+          "views": 2993
+        },
+        {
+          "date": "2026-12-18",
+          "views": 3701
+        },
+        {
+          "date": "2026-12-19",
+          "views": 16438
+        },
+        {
+          "date": "2026-12-20",
+          "views": 5480
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=Marcello%20Mastroianni&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/14/2026,cd_max:12/20/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-14&end=2026-12-20&pages=Marcello_Mastroianni",
+      "article_url": "https://it.wikipedia.org/wiki/Marcello_Mastroianni",
+      "description": "Attore italiano, protagonista de La dolce vita, il 19 dicembre ricorre il trentesimo anniversario della sua morte.",
+      "description_source": "openai",
+      "image_filename": "Marcello_Mastroianni_02.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Marcello_Mastroianni_02.jpg/1280px-Marcello_Mastroianni_02.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "image_commons_url": "https://commons.wikimedia.org/wiki/File:Marcello_Mastroianni_02.jpg",
+      "image_license": "CC BY-SA 3.0",
+      "image_copyrighted": "True",
+      "description_model": "gpt-6.1-terra"
+    },
+    {
+      "rank": 17,
+      "article": "Secret_Wars",
+      "views": 28544,
+      "daily_views": [
+        {
+          "date": "2026-12-14",
+          "views": 0
+        },
+        {
+          "date": "2026-12-15",
+          "views": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 4266
+        },
+        {
+          "date": "2026-12-17",
+          "views": 7219
+        },
+        {
+          "date": "2026-12-18",
+          "views": 5244
+        },
+        {
+          "date": "2026-12-19",
+          "views": 5500
+        },
+        {
+          "date": "2026-12-20",
+          "views": 6315
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=Secret%20Wars&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/14/2026,cd_max:12/20/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-14&end=2026-12-20&pages=Secret_Wars",
+      "article_url": "https://it.wikipedia.org/wiki/Secret_Wars",
+      "description": "Miniserie a fumetti Marvel del 2015, il picco è probabilmente legato all'uscita di Avengers: Doomsday il 16 dicembre e alle notizie sul seguito Avengers: Secret Wars.",
+      "description_source": "openai",
+      "image_filename": "",
+      "image_url": "",
+      "image_commons_url": "",
+      "image_license": "",
+      "image_copyrighted": "",
+      "description_model": "gpt-6.1-terra"
+    },
+    {
+      "rank": 18,
+      "article": "Romano_Floriani_Mussolini",
+      "views": 27247,
+      "daily_views": [
+        {
+          "date": "2026-12-14",
+          "views": 7866
+        },
+        {
+          "date": "2026-12-15",
+          "views": 4057
+        },
+        {
+          "date": "2026-12-16",
+          "views": 3742
+        },
+        {
+          "date": "2026-12-17",
+          "views": 3191
+        },
+        {
+          "date": "2026-12-18",
+          "views": 3932
+        },
+        {
+          "date": "2026-12-19",
+          "views": 2695
+        },
+        {
+          "date": "2026-12-20",
+          "views": 1764
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=Romano%20Floriani%20Mussolini&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/14/2026,cd_max:12/20/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-14&end=2026-12-20&pages=Romano_Floriani_Mussolini",
+      "article_url": "https://it.wikipedia.org/wiki/Romano_Floriani_Mussolini",
+      "description": "Calciatore della Lazio, nel derby con la Roma del 13 dicembre il suo cognome torna nei cori dei tifosi.",
+      "description_source": "openai",
+      "image_filename": "",
+      "image_url": "",
+      "image_commons_url": "",
+      "image_license": "",
+      "image_copyrighted": "",
+      "description_model": "gpt-6.1-terra"
+    },
+    {
+      "rank": 19,
+      "article": "G20_(paesi_industrializzati)",
+      "views": 26031,
+      "daily_views": [
+        {
+          "date": "2026-12-14",
+          "views": 8661
+        },
+        {
+          "date": "2026-12-15",
+          "views": 9395
+        },
+        {
+          "date": "2026-12-16",
+          "views": 5077
+        },
+        {
+          "date": "2026-12-17",
+          "views": 2142
+        },
+        {
+          "date": "2026-12-18",
+          "views": 756
+        },
+        {
+          "date": "2026-12-19",
+          "views": 0
+        },
+        {
+          "date": "2026-12-20",
+          "views": 0
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=G20%20%28paesi%20industrializzati%29&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/14/2026,cd_max:12/20/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-14&end=2026-12-20&pages=G20_(paesi_industrializzati)",
+      "article_url": "https://it.wikipedia.org/wiki/G20_(paesi_industrializzati)",
+      "description": "Il vertice del G20 si tiene a Miami, negli Stati Uniti, il 14 e il 15 dicembre.",
+      "description_source": "openai",
+      "image_filename": "G20_2023_map.svg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/G20_2023_map.svg/1280px-G20_2023_map.svg.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "image_commons_url": "https://commons.wikimedia.org/wiki/File:G20_2023_map.svg",
+      "image_license": "CC BY-SA 4.0",
+      "image_copyrighted": "True",
+      "description_model": "gpt-6.1-terra"
+    },
+    {
+      "rank": 20,
+      "article": "Giovanni_Malagò",
+      "views": 24691,
+      "daily_views": [
+        {
+          "date": "2026-12-14",
+          "views": 14848
+        },
+        {
+          "date": "2026-12-15",
+          "views": 6495
+        },
+        {
+          "date": "2026-12-16",
+          "views": 2261
+        },
+        {
+          "date": "2026-12-17",
+          "views": 1087
+        },
+        {
+          "date": "2026-12-18",
+          "views": 0
+        },
+        {
+          "date": "2026-12-19",
+          "views": 0
+        },
+        {
+          "date": "2026-12-20",
+          "views": 0
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=Giovanni%20Malag%C3%B2&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/14/2026,cd_max:12/20/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-14&end=2026-12-20&pages=Giovanni_Malag%C3%B2",
+      "article_url": "https://it.wikipedia.org/wiki/Giovanni_Malag%C3%B2",
+      "description": "Dirigente sportivo ed ex presidente del CONI, il 14 dicembre viene battuto da Adriano Galliani alle elezioni per la presidenza della FIGC.",
+      "description_source": "openai",
+      "image_filename": "Giovanni_Malagò_2021_(cropped).JPG",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Giovanni_Malag%C3%B2_2021_%28cropped%29.JPG?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "image_commons_url": "https://commons.wikimedia.org/wiki/File:Giovanni_Malag%C3%B2_2021_(cropped).JPG",
+      "image_license": "Attribution",
+      "image_copyrighted": "",
+      "description_model": "gpt-6.1-terra"
+    },
+    {
+      "rank": 21,
+      "article": "From",
+      "views": 24371,
+      "daily_views": [
+        {
+          "date": "2026-12-14",
+          "views": 4019
+        },
+        {
+          "date": "2026-12-15",
+          "views": 3589
+        },
+        {
+          "date": "2026-12-16",
+          "views": 3019
+        },
+        {
+          "date": "2026-12-17",
+          "views": 2933
+        },
+        {
+          "date": "2026-12-18",
+          "views": 2715
+        },
+        {
+          "date": "2026-12-19",
+          "views": 3477
+        },
+        {
+          "date": "2026-12-20",
+          "views": 4619
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=From&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/14/2026,cd_max:12/20/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-14&end=2026-12-20&pages=From",
+      "article_url": "https://it.wikipedia.org/wiki/From",
+      "description": "Serie televisiva statunitense ideata da John Griffin, è in classifica per la terza settimana consecutiva senza picchi di rilievo.",
+      "description_source": "openai",
+      "image_filename": "From_(TV_series).png",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/it/thumb/5/5f/From_%28TV_series%29.png/1280px-From_%28TV_series%29.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "image_commons_url": "https://commons.wikimedia.org/wiki/File:From_(TV_series).png",
+      "image_license": "",
+      "image_copyrighted": "",
+      "description_model": "gpt-6.1-terra"
+    },
+    {
+      "rank": 22,
+      "article": "Dottor_Destino",
+      "views": 24315,
+      "daily_views": [
+        {
+          "date": "2026-12-14",
+          "views": 1243
+        },
+        {
+          "date": "2026-12-15",
+          "views": 1407
+        },
+        {
+          "date": "2026-12-16",
+          "views": 3930
+        },
+        {
+          "date": "2026-12-17",
+          "views": 4470
+        },
+        {
+          "date": "2026-12-18",
+          "views": 4058
+        },
+        {
+          "date": "2026-12-19",
+          "views": 4249
+        },
+        {
+          "date": "2026-12-20",
+          "views": 4958
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=Dottor%20Destino&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/14/2026,cd_max:12/20/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-14&end=2026-12-20&pages=Dottor_Destino",
+      "article_url": "https://it.wikipedia.org/wiki/Dottor_Destino",
+      "description": "Personaggio dei fumetti Marvel, è interpretato da Robert Downey Jr. in Avengers: Doomsday, al cinema dal 16 dicembre.",
+      "description_source": "openai",
+      "image_filename": "Dottor-destino.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/it/c/ca/Dottor-destino.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "image_commons_url": "https://commons.wikimedia.org/wiki/File:Dottor-destino.jpg",
+      "image_license": "",
+      "image_copyrighted": "",
+      "description_model": "gpt-6.1-terra"
+    },
+    {
+      "rank": 23,
+      "article": "Una_piccola_formalità",
+      "views": 24139,
+      "daily_views": [
+        {
+          "date": "2026-12-14",
+          "views": 2403
+        },
+        {
+          "date": "2026-12-15",
+          "views": 1746
+        },
+        {
+          "date": "2026-12-16",
+          "views": 1668
+        },
+        {
+          "date": "2026-12-17",
+          "views": 7488
+        },
+        {
+          "date": "2026-12-18",
+          "views": 5276
+        },
+        {
+          "date": "2026-12-19",
+          "views": 3468
+        },
+        {
+          "date": "2026-12-20",
+          "views": 2090
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=Una%20piccola%20formalit%C3%A0&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/14/2026,cd_max:12/20/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-14&end=2026-12-20&pages=Una_piccola_formalit%C3%A0",
+      "article_url": "https://it.wikipedia.org/wiki/Una_piccola_formalit%C3%A0",
+      "description": "Il 17 dicembre va in onda su Rai 1 l'ultima puntata della serie con Pilar Fogliati.",
+      "description_source": "openai",
+      "image_filename": "Una_piccola_formalità.png",
+      "image_url": "https://upload.wikimedia.org/wikipedia/it/7/7f/Una_piccola_formalit%C3%A0.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "image_commons_url": "https://commons.wikimedia.org/wiki/File:Una_piccola_formalit%C3%A0.png",
+      "image_license": "",
+      "image_copyrighted": "",
+      "description_model": "gpt-6.1-terra"
+    },
+    {
+      "rank": 24,
+      "article": "Dune_-_Parte_due",
+      "views": 24084,
+      "daily_views": [
+        {
+          "date": "2026-12-14",
+          "views": 2193
+        },
+        {
+          "date": "2026-12-15",
+          "views": 2635
+        },
+        {
+          "date": "2026-12-16",
+          "views": 3029
+        },
+        {
+          "date": "2026-12-17",
+          "views": 3085
+        },
+        {
+          "date": "2026-12-18",
+          "views": 3162
+        },
+        {
+          "date": "2026-12-19",
+          "views": 4477
+        },
+        {
+          "date": "2026-12-20",
+          "views": 5503
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=Dune%20-%20Parte%20due&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/14/2026,cd_max:12/20/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-14&end=2026-12-20&pages=Dune_-_Parte_due",
+      "article_url": "https://it.wikipedia.org/wiki/Dune_-_Parte_due",
+      "description": "Film del 2024 diretto da Denis Villeneuve, precede Dune - Parte tre, al cinema dal 16 dicembre.",
+      "description_source": "openai",
+      "image_filename": "DunePart2.png",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/it/thumb/2/2b/DunePart2.png/1280px-DunePart2.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "image_commons_url": "https://commons.wikimedia.org/wiki/File:DunePart2.png",
+      "image_license": "",
+      "image_copyrighted": "",
+      "description_model": "gpt-6.1-terra"
+    },
+    {
+      "rank": 25,
+      "article": "Ciclo_di_Dune",
+      "views": 23764,
+      "daily_views": [
+        {
+          "date": "2026-12-14",
+          "views": 1343
+        },
+        {
+          "date": "2026-12-15",
+          "views": 1950
+        },
+        {
+          "date": "2026-12-16",
+          "views": 3300
+        },
+        {
+          "date": "2026-12-17",
+          "views": 3124
+        },
+        {
+          "date": "2026-12-18",
+          "views": 3281
+        },
+        {
+          "date": "2026-12-19",
+          "views": 4635
+        },
+        {
+          "date": "2026-12-20",
+          "views": 6131
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=Ciclo%20di%20Dune&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/14/2026,cd_max:12/20/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-14&end=2026-12-20&pages=Ciclo_di_Dune",
+      "article_url": "https://it.wikipedia.org/wiki/Ciclo_di_Dune",
+      "description": "Serie di romanzi di fantascienza avviata da Frank Herbert, da cui è tratta la trilogia conclusa da Dune - Parte tre, al cinema dal 16 dicembre.",
+      "description_source": "openai",
+      "image_filename": "Dune_first_edition_logo.svg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Dune_first_edition_logo.svg/1280px-Dune_first_edition_logo.svg.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "image_commons_url": "https://commons.wikimedia.org/wiki/File:Dune_first_edition_logo.svg",
+      "image_license": "Public domain",
+      "image_copyrighted": "False",
+      "description_model": "gpt-6.1-terra"
+    },
+    {
+      "rank": 26,
+      "article": "Impresa_di_Fiume",
+      "views": 23760,
+      "daily_views": [
+        {
+          "date": "2026-12-14",
+          "views": 15738
+        },
+        {
+          "date": "2026-12-15",
+          "views": 5051
+        },
+        {
+          "date": "2026-12-16",
+          "views": 1563
+        },
+        {
+          "date": "2026-12-17",
+          "views": 863
+        },
+        {
+          "date": "2026-12-18",
+          "views": 545
+        },
+        {
+          "date": "2026-12-19",
+          "views": 0
+        },
+        {
+          "date": "2026-12-20",
+          "views": 0
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=Impresa%20di%20Fiume&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/14/2026,cd_max:12/20/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-14&end=2026-12-20&pages=Impresa_di_Fiume",
+      "article_url": "https://it.wikipedia.org/wiki/Impresa_di_Fiume",
+      "description": "Occupazione di Fiume guidata da Gabriele D'Annunzio, ispira la miniserie Una storia più grande di noi, in onda il 13 e il 14 dicembre su Rai 1.",
+      "description_source": "openai",
+      "image_filename": "Foto_Fiume.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/it/thumb/a/a7/Foto_Fiume.jpg/1280px-Foto_Fiume.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "image_commons_url": "https://commons.wikimedia.org/wiki/File:Foto_Fiume.jpg",
+      "image_license": "Public domain",
+      "image_copyrighted": "False",
+      "description_model": "gpt-6.1-terra"
+    },
+    {
+      "rank": 27,
+      "article": "Alberto_Tomba",
+      "views": 23694,
+      "daily_views": [
+        {
+          "date": "2026-12-14",
+          "views": 0
+        },
+        {
+          "date": "2026-12-15",
+          "views": 0
+        },
+        {
+          "date": "2026-12-16",
+          "views": 0
+        },
+        {
+          "date": "2026-12-17",
+          "views": 650
+        },
+        {
+          "date": "2026-12-18",
+          "views": 5030
+        },
+        {
+          "date": "2026-12-19",
+          "views": 13491
+        },
+        {
+          "date": "2026-12-20",
+          "views": 4523
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=Alberto%20Tomba&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/14/2026,cd_max:12/20/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-14&end=2026-12-20&pages=Alberto_Tomba",
+      "article_url": "https://it.wikipedia.org/wiki/Alberto_Tomba",
+      "description": "Ex sciatore italiano, vincitore di tre ori olimpici, compie 60 anni il 19 dicembre.",
+      "description_source": "openai",
+      "image_filename": "Alberto_Tomba_-_Bormio,_1995_-_Coppa_del_Mondo_di_sci_alpino.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/it/1/1c/Alberto_Tomba_-_Bormio%2C_1995_-_Coppa_del_Mondo_di_sci_alpino.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "image_commons_url": "https://commons.wikimedia.org/wiki/File:Alberto_Tomba_-_Bormio%2C_1995_-_Coppa_del_Mondo_di_sci_alpino.jpg",
+      "image_license": "",
+      "image_copyrighted": "",
+      "description_model": "gpt-6.1-terra"
+    },
+    {
+      "rank": 28,
+      "article": "Discussioni_Wikipedia:2_milioni_di_voci",
+      "views": 23585,
+      "daily_views": [
+        {
+          "date": "2026-12-14",
+          "views": 3639
+        },
+        {
+          "date": "2026-12-15",
+          "views": 3447
+        },
+        {
+          "date": "2026-12-16",
+          "views": 3906
+        },
+        {
+          "date": "2026-12-17",
+          "views": 3097
+        },
+        {
+          "date": "2026-12-18",
+          "views": 3045
+        },
+        {
+          "date": "2026-12-19",
+          "views": 3523
+        },
+        {
+          "date": "2026-12-20",
+          "views": 2928
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=Discussioni%20Wikipedia%3A2%20milioni%20di%20voci&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/14/2026,cd_max:12/20/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-14&end=2026-12-20&pages=Discussioni_Wikipedia%3A2_milioni_di_voci",
+      "article_url": "https://it.wikipedia.org/wiki/Discussioni_Wikipedia%3A2_milioni_di_voci",
+      "description": "Pagina di discussione dedicata ai due milioni di voci di Wikipedia in italiano, traguardo riportato dalla stampa il 17 dicembre.",
+      "description_source": "openai",
+      "image_filename": "",
+      "image_url": "",
+      "image_commons_url": "",
+      "image_license": "",
+      "image_copyrighted": "",
+      "description_model": "gpt-6.1-terra"
+    },
+    {
+      "rank": 29,
+      "article": "Massimiliano_Allegri",
+      "views": 23516,
+      "daily_views": [
+        {
+          "date": "2026-12-14",
+          "views": 7728
+        },
+        {
+          "date": "2026-12-15",
+          "views": 2917
+        },
+        {
+          "date": "2026-12-16",
+          "views": 3565
+        },
+        {
+          "date": "2026-12-17",
+          "views": 4241
+        },
+        {
+          "date": "2026-12-18",
+          "views": 1575
+        },
+        {
+          "date": "2026-12-19",
+          "views": 1201
+        },
+        {
+          "date": "2026-12-20",
+          "views": 2289
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=Massimiliano%20Allegri&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/14/2026,cd_max:12/20/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-14&end=2026-12-20&pages=Massimiliano_Allegri",
+      "article_url": "https://it.wikipedia.org/wiki/Massimiliano_Allegri",
+      "description": "Allenatore del Napoli, dopo la partita con il Milan del 13 dicembre si lamenta per l'attesa prima dell'intervista televisiva.",
+      "description_source": "openai",
+      "image_filename": "Incontro_con_le_squadre_finaliste_della_Coppa_Italia_di_calcio_Frecciarossa_Atalanta_-_Juventus_01_-_Massimiliano_Allegri_(cropped).jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Incontro_con_le_squadre_finaliste_della_Coppa_Italia_di_calcio_Frecciarossa_Atalanta_-_Juventus_01_-_Massimiliano_Allegri_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "image_commons_url": "https://commons.wikimedia.org/wiki/File:Incontro_con_le_squadre_finaliste_della_Coppa_Italia_di_calcio_Frecciarossa_Atalanta_-_Juventus_01_-_Massimiliano_Allegri_(cropped).jpg",
+      "image_license": "Attribution",
+      "image_copyrighted": "",
+      "description_model": "gpt-6.1-terra"
+    },
+    {
+      "rank": 30,
+      "article": "Alessandra_Mastronardi",
+      "views": 22780,
+      "daily_views": [
+        {
+          "date": "2026-12-14",
+          "views": 10454
+        },
+        {
+          "date": "2026-12-15",
+          "views": 5048
+        },
+        {
+          "date": "2026-12-16",
+          "views": 1998
+        },
+        {
+          "date": "2026-12-17",
+          "views": 1275
+        },
+        {
+          "date": "2026-12-18",
+          "views": 1134
+        },
+        {
+          "date": "2026-12-19",
+          "views": 1372
+        },
+        {
+          "date": "2026-12-20",
+          "views": 1499
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=Alessandra%20Mastronardi&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/14/2026,cd_max:12/20/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-14&end=2026-12-20&pages=Alessandra_Mastronardi",
+      "article_url": "https://it.wikipedia.org/wiki/Alessandra_Mastronardi",
+      "description": "Attrice italiana, il 14 dicembre co-conduce l'ultima puntata di GialappaShow.",
+      "description_source": "openai",
+      "image_filename": "Alessandra-Mastronardi-LAllieva-Spettacolo-Italiano-Alberto-Fuschi.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Alessandra-Mastronardi-LAllieva-Spettacolo-Italiano-Alberto-Fuschi.jpg/1280px-Alessandra-Mastronardi-LAllieva-Spettacolo-Italiano-Alberto-Fuschi.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "image_commons_url": "https://commons.wikimedia.org/wiki/File:Alessandra-Mastronardi-LAllieva-Spettacolo-Italiano-Alberto-Fuschi.jpg",
+      "image_license": "CC BY-SA 4.0",
+      "image_copyrighted": "True",
+      "description_model": "gpt-6.1-terra"
+    }
+  ]
+}
