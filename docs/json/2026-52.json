@@ -1,0 +1,1411 @@
+{
+  "project": "it.wikipedia",
+  "access": "all-access",
+  "year": 2026,
+  "week": 52,
+  "start_date": "2026-12-21",
+  "end_date": "2026-12-27",
+  "days": [
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27"
+  ],
+  "available_days": [
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27"
+  ],
+  "complete": true,
+  "missing_days": [],
+  "total_articles": 2901,
+  "articles": [
+    {
+      "rank": 1,
+      "article": "Clint_Eastwood",
+      "views": 508180,
+      "daily_views": [
+        {
+          "date": "2026-12-21",
+          "views": 1058
+        },
+        {
+          "date": "2026-12-22",
+          "views": 722
+        },
+        {
+          "date": "2026-12-23",
+          "views": 347064
+        },
+        {
+          "date": "2026-12-24",
+          "views": 83161
+        },
+        {
+          "date": "2026-12-25",
+          "views": 38302
+        },
+        {
+          "date": "2026-12-26",
+          "views": 23056
+        },
+        {
+          "date": "2026-12-27",
+          "views": 14817
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=Clint%20Eastwood&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/21/2026,cd_max:12/27/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-21&end=2026-12-27&pages=Clint_Eastwood",
+      "article_url": "https://it.wikipedia.org/wiki/Clint_Eastwood",
+      "description": "Attore e regista statunitense, protagonista dei western di Sergio Leone, muore a 96 anni; la notizia viene diffusa il 23 dicembre.",
+      "description_source": "openai",
+      "image_filename": "Clint_Eastwood_1976_(cropped).jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Clint_Eastwood_1976_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "image_commons_url": "https://commons.wikimedia.org/wiki/File:Clint_Eastwood_1976_(cropped).jpg",
+      "image_license": "Public domain",
+      "image_copyrighted": "False",
+      "description_model": "gpt-6.1-terra"
+    },
+    {
+      "rank": 2,
+      "article": "Filmografia_di_Clint_Eastwood",
+      "views": 170732,
+      "daily_views": [
+        {
+          "date": "2026-12-21",
+          "views": 0
+        },
+        {
+          "date": "2026-12-22",
+          "views": 0
+        },
+        {
+          "date": "2026-12-23",
+          "views": 104676
+        },
+        {
+          "date": "2026-12-24",
+          "views": 30690
+        },
+        {
+          "date": "2026-12-25",
+          "views": 16491
+        },
+        {
+          "date": "2026-12-26",
+          "views": 11191
+        },
+        {
+          "date": "2026-12-27",
+          "views": 7684
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=Filmografia%20di%20Clint%20Eastwood&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/21/2026,cd_max:12/27/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-21&end=2026-12-27&pages=Filmografia_di_Clint_Eastwood",
+      "article_url": "https://it.wikipedia.org/wiki/Filmografia_di_Clint_Eastwood",
+      "description": "Il 23 dicembre viene diffusa la notizia della morte di Clint Eastwood, attore e regista statunitense.",
+      "description_source": "openai",
+      "image_filename": "ClintEastwoodCannesMay08.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/ClintEastwoodCannesMay08.jpg/1280px-ClintEastwoodCannesMay08.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "image_commons_url": "https://commons.wikimedia.org/wiki/File:ClintEastwoodCannesMay08.jpg",
+      "image_license": "CC BY-SA 1.0",
+      "image_copyrighted": "True",
+      "description_model": "gpt-6.1-terra"
+    },
+    {
+      "rank": 3,
+      "article": "Harry_Potter_(serie_televisiva)",
+      "views": 168338,
+      "daily_views": [
+        {
+          "date": "2026-12-21",
+          "views": 2594
+        },
+        {
+          "date": "2026-12-22",
+          "views": 2577
+        },
+        {
+          "date": "2026-12-23",
+          "views": 2844
+        },
+        {
+          "date": "2026-12-24",
+          "views": 5864
+        },
+        {
+          "date": "2026-12-25",
+          "views": 52347
+        },
+        {
+          "date": "2026-12-26",
+          "views": 57453
+        },
+        {
+          "date": "2026-12-27",
+          "views": 44659
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=Harry%20Potter%20%28serie%20televisiva%29&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/21/2026,cd_max:12/27/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-21&end=2026-12-27&pages=Harry_Potter_(serie_televisiva)",
+      "article_url": "https://it.wikipedia.org/wiki/Harry_Potter_(serie_televisiva)",
+      "description": "Il 25 dicembre escono su HBO Max i primi due episodi della serie tratta dai romanzi di J. K. Rowling.",
+      "description_source": "openai",
+      "image_filename": "Harry_Potter_TV_series_logo.png",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Harry_Potter_TV_series_logo.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "image_commons_url": "https://commons.wikimedia.org/wiki/File:Harry_Potter_TV_series_logo.png",
+      "image_license": "Public domain",
+      "image_copyrighted": "False",
+      "description_model": "gpt-6.1-terra"
+    },
+    {
+      "rank": 4,
+      "article": "Avengers:_Doomsday",
+      "views": 100935,
+      "daily_views": [
+        {
+          "date": "2026-12-21",
+          "views": 21019
+        },
+        {
+          "date": "2026-12-22",
+          "views": 16330
+        },
+        {
+          "date": "2026-12-23",
+          "views": 13978
+        },
+        {
+          "date": "2026-12-24",
+          "views": 11688
+        },
+        {
+          "date": "2026-12-25",
+          "views": 10711
+        },
+        {
+          "date": "2026-12-26",
+          "views": 13486
+        },
+        {
+          "date": "2026-12-27",
+          "views": 13723
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=Avengers%3A%20Doomsday&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/21/2026,cd_max:12/27/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-21&end=2026-12-27&pages=Avengers%3A_Doomsday",
+      "article_url": "https://it.wikipedia.org/wiki/Avengers%3A_Doomsday",
+      "description": "Film Marvel diretto da Anthony e Joe Russo, è al cinema dal 16 dicembre e resta in classifica per la seconda settimana.",
+      "description_source": "openai",
+      "image_filename": "AvengersDoomsday.png",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/it/thumb/d/d1/AvengersDoomsday.png/1280px-AvengersDoomsday.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "image_commons_url": "https://commons.wikimedia.org/wiki/File:AvengersDoomsday.png",
+      "image_license": "",
+      "image_copyrighted": "",
+      "description_model": "gpt-6.1-terra"
+    },
+    {
+      "rank": 5,
+      "article": "Supercoppa_italiana",
+      "views": 98116,
+      "daily_views": [
+        {
+          "date": "2026-12-21",
+          "views": 8067
+        },
+        {
+          "date": "2026-12-22",
+          "views": 54879
+        },
+        {
+          "date": "2026-12-23",
+          "views": 27534
+        },
+        {
+          "date": "2026-12-24",
+          "views": 4006
+        },
+        {
+          "date": "2026-12-25",
+          "views": 1629
+        },
+        {
+          "date": "2026-12-26",
+          "views": 1156
+        },
+        {
+          "date": "2026-12-27",
+          "views": 845
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=Supercoppa%20italiana&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/21/2026,cd_max:12/27/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-21&end=2026-12-27&pages=Supercoppa_italiana",
+      "article_url": "https://it.wikipedia.org/wiki/Supercoppa_italiana",
+      "description": "Il 22 dicembre la Lazio vince la Supercoppa italiana battendo l'Inter 2-1 a San Siro.",
+      "description_source": "openai",
+      "image_filename": "Logo_EA_SPORTS_FC_SuperCup_2024-2025.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Logo_EA_SPORTS_FC_SuperCup_2024-2025.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "image_commons_url": "https://commons.wikimedia.org/wiki/File:Logo_EA_SPORTS_FC_SuperCup_2024-2025.jpg",
+      "image_license": "Public domain",
+      "image_copyrighted": "False",
+      "description_model": "gpt-6.1-terra"
+    },
+    {
+      "rank": 6,
+      "article": "Le_nuove_disavventure_di_Cliff_Booth",
+      "views": 77744,
+      "daily_views": [
+        {
+          "date": "2026-12-21",
+          "views": 1029
+        },
+        {
+          "date": "2026-12-22",
+          "views": 1218
+        },
+        {
+          "date": "2026-12-23",
+          "views": 12519
+        },
+        {
+          "date": "2026-12-24",
+          "views": 12181
+        },
+        {
+          "date": "2026-12-25",
+          "views": 15382
+        },
+        {
+          "date": "2026-12-26",
+          "views": 18565
+        },
+        {
+          "date": "2026-12-27",
+          "views": 16850
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=Le%20nuove%20disavventure%20di%20Cliff%20Booth&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/21/2026,cd_max:12/27/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-21&end=2026-12-27&pages=Le_nuove_disavventure_di_Cliff_Booth",
+      "article_url": "https://it.wikipedia.org/wiki/Le_nuove_disavventure_di_Cliff_Booth",
+      "description": "Film Netflix diretto da David Fincher e interpretato da Brad Pitt, riceve diverse recensioni il 23 dicembre.",
+      "description_source": "openai",
+      "image_filename": "Le_nuove_disavventure_di_Cliff_Booth.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/it/thumb/1/1d/Le_nuove_disavventure_di_Cliff_Booth.jpg/1280px-Le_nuove_disavventure_di_Cliff_Booth.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "image_commons_url": "https://commons.wikimedia.org/wiki/File:Le_nuove_disavventure_di_Cliff_Booth.jpg",
+      "image_license": "",
+      "image_copyrighted": "",
+      "description_model": "gpt-6.1-terra"
+    },
+    {
+      "rank": 7,
+      "article": "Episodi_di_Harry_Potter",
+      "views": 69835,
+      "daily_views": [
+        {
+          "date": "2026-12-21",
+          "views": 0
+        },
+        {
+          "date": "2026-12-22",
+          "views": 0
+        },
+        {
+          "date": "2026-12-23",
+          "views": 0
+        },
+        {
+          "date": "2026-12-24",
+          "views": 822
+        },
+        {
+          "date": "2026-12-25",
+          "views": 23780
+        },
+        {
+          "date": "2026-12-26",
+          "views": 26205
+        },
+        {
+          "date": "2026-12-27",
+          "views": 19028
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=Episodi%20di%20Harry%20Potter&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/21/2026,cd_max:12/27/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-21&end=2026-12-27&pages=Episodi_di_Harry_Potter",
+      "article_url": "https://it.wikipedia.org/wiki/Episodi_di_Harry_Potter",
+      "description": "Il 25 dicembre escono su HBO Max i primi due episodi della serie televisiva Harry Potter.",
+      "description_source": "openai",
+      "image_filename": "HPTV_S1_Logo.png",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/84/HPTV_S1_Logo.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "image_commons_url": "https://commons.wikimedia.org/wiki/File:HPTV_S1_Logo.png",
+      "image_license": "CC BY 4.0",
+      "image_copyrighted": "True",
+      "description_model": "gpt-6.1-terra"
+    },
+    {
+      "rank": 8,
+      "article": "Gennaro_Gattuso",
+      "views": 67972,
+      "daily_views": [
+        {
+          "date": "2026-12-21",
+          "views": 3042
+        },
+        {
+          "date": "2026-12-22",
+          "views": 23895
+        },
+        {
+          "date": "2026-12-23",
+          "views": 26357
+        },
+        {
+          "date": "2026-12-24",
+          "views": 6505
+        },
+        {
+          "date": "2026-12-25",
+          "views": 3892
+        },
+        {
+          "date": "2026-12-26",
+          "views": 2459
+        },
+        {
+          "date": "2026-12-27",
+          "views": 1822
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=Gennaro%20Gattuso&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/21/2026,cd_max:12/27/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-21&end=2026-12-27&pages=Gennaro_Gattuso",
+      "article_url": "https://it.wikipedia.org/wiki/Gennaro_Gattuso",
+      "description": "Allenatore della Lazio, il 22 dicembre vince la Supercoppa italiana battendo l'Inter 2-1.",
+      "description_source": "openai",
+      "image_filename": "Gennaro_Gattuso_2008.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Gennaro_Gattuso_2008.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "image_commons_url": "https://commons.wikimedia.org/wiki/File:Gennaro_Gattuso_2008.jpg",
+      "image_license": "CC BY-SA 3.0",
+      "image_copyrighted": "True",
+      "description_model": "gpt-6.1-terra"
+    },
+    {
+      "rank": 9,
+      "article": "Dune_(film_2021)",
+      "views": 62976,
+      "daily_views": [
+        {
+          "date": "2026-12-21",
+          "views": 24747
+        },
+        {
+          "date": "2026-12-22",
+          "views": 9319
+        },
+        {
+          "date": "2026-12-23",
+          "views": 5235
+        },
+        {
+          "date": "2026-12-24",
+          "views": 4238
+        },
+        {
+          "date": "2026-12-25",
+          "views": 5127
+        },
+        {
+          "date": "2026-12-26",
+          "views": 6917
+        },
+        {
+          "date": "2026-12-27",
+          "views": 7393
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=Dune%20%28film%202021%29&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/21/2026,cd_max:12/27/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-21&end=2026-12-27&pages=Dune_(film_2021)",
+      "article_url": "https://it.wikipedia.org/wiki/Dune_(film_2021)",
+      "description": "Film del 2021 diretto da Denis Villeneuve, va in onda il 21 dicembre su Italia 1. Il terzo capitolo è al cinema dal 16 dicembre.",
+      "description_source": "openai",
+      "image_filename": "Dune_(film_2021).png",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/it/thumb/a/a0/Dune_%28film_2021%29.png/1280px-Dune_%28film_2021%29.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "image_commons_url": "https://commons.wikimedia.org/wiki/File:Dune_(film_2021).png",
+      "image_license": "",
+      "image_copyrighted": "",
+      "description_model": "gpt-6.1-terra"
+    },
+    {
+      "rank": 10,
+      "article": "Parenti_serpenti",
+      "views": 57332,
+      "daily_views": [
+        {
+          "date": "2026-12-21",
+          "views": 1427
+        },
+        {
+          "date": "2026-12-22",
+          "views": 1750
+        },
+        {
+          "date": "2026-12-23",
+          "views": 1811
+        },
+        {
+          "date": "2026-12-24",
+          "views": 3331
+        },
+        {
+          "date": "2026-12-25",
+          "views": 23366
+        },
+        {
+          "date": "2026-12-26",
+          "views": 19092
+        },
+        {
+          "date": "2026-12-27",
+          "views": 6555
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=Parenti%20serpenti&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/21/2026,cd_max:12/27/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-21&end=2026-12-27&pages=Parenti_serpenti",
+      "article_url": "https://it.wikipedia.org/wiki/Parenti_serpenti",
+      "description": "Film natalizio del 1992 diretto da Mario Monicelli, il picco è probabilmente legato al Natale del 25 dicembre.",
+      "description_source": "openai",
+      "image_filename": "Parenti_serpenti.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/it/f/ff/Parenti_serpenti.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "image_commons_url": "https://commons.wikimedia.org/wiki/File:Parenti_serpenti.jpg",
+      "image_license": "",
+      "image_copyrighted": "",
+      "description_model": "gpt-6.1-terra"
+    },
+    {
+      "rank": 11,
+      "article": "George_Michael",
+      "views": 55064,
+      "daily_views": [
+        {
+          "date": "2026-12-21",
+          "views": 1696
+        },
+        {
+          "date": "2026-12-22",
+          "views": 1975
+        },
+        {
+          "date": "2026-12-23",
+          "views": 2496
+        },
+        {
+          "date": "2026-12-24",
+          "views": 15766
+        },
+        {
+          "date": "2026-12-25",
+          "views": 20120
+        },
+        {
+          "date": "2026-12-26",
+          "views": 9774
+        },
+        {
+          "date": "2026-12-27",
+          "views": 3237
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=George%20Michael&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/21/2026,cd_max:12/27/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-21&end=2026-12-27&pages=George_Michael",
+      "article_url": "https://it.wikipedia.org/wiki/George_Michael",
+      "description": "Cantante britannico e voce degli Wham!, il 25 dicembre ricorre il decimo anniversario della sua morte.",
+      "description_source": "openai",
+      "image_filename": "George_Michael_(2011).jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/06/George_Michael_%282011%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "image_commons_url": "https://commons.wikimedia.org/wiki/File:George_Michael_(2011).jpg",
+      "image_license": "CC BY-SA 4.0",
+      "image_copyrighted": "True",
+      "description_model": "gpt-6.1-terra"
+    },
+    {
+      "rank": 12,
+      "article": "Una_poltrona_per_due",
+      "views": 53451,
+      "daily_views": [
+        {
+          "date": "2026-12-21",
+          "views": 909
+        },
+        {
+          "date": "2026-12-22",
+          "views": 854
+        },
+        {
+          "date": "2026-12-23",
+          "views": 1341
+        },
+        {
+          "date": "2026-12-24",
+          "views": 33204
+        },
+        {
+          "date": "2026-12-25",
+          "views": 10682
+        },
+        {
+          "date": "2026-12-26",
+          "views": 4376
+        },
+        {
+          "date": "2026-12-27",
+          "views": 2085
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=Una%20poltrona%20per%20due&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/21/2026,cd_max:12/27/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-21&end=2026-12-27&pages=Una_poltrona_per_due",
+      "article_url": "https://it.wikipedia.org/wiki/Una_poltrona_per_due",
+      "description": "Film del 1983 diretto da John Landis, va in onda il 24 dicembre su Italia 1.",
+      "description_source": "openai",
+      "image_filename": "Una_poltrona_per_due.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/it/2/2f/Una_poltrona_per_due.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "image_commons_url": "https://commons.wikimedia.org/wiki/File:Una_poltrona_per_due.jpg",
+      "image_license": "",
+      "image_copyrighted": "",
+      "description_model": "gpt-6.1-terra"
+    },
+    {
+      "rank": 13,
+      "article": "Carlos_Tévez",
+      "views": 53311,
+      "daily_views": [
+        {
+          "date": "2026-12-21",
+          "views": 30767
+        },
+        {
+          "date": "2026-12-22",
+          "views": 12428
+        },
+        {
+          "date": "2026-12-23",
+          "views": 3237
+        },
+        {
+          "date": "2026-12-24",
+          "views": 2494
+        },
+        {
+          "date": "2026-12-25",
+          "views": 2136
+        },
+        {
+          "date": "2026-12-26",
+          "views": 1259
+        },
+        {
+          "date": "2026-12-27",
+          "views": 990
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=Carlos%20T%C3%A9vez&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/21/2026,cd_max:12/27/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-21&end=2026-12-27&pages=Carlos_T%C3%A9vez",
+      "article_url": "https://it.wikipedia.org/wiki/Carlos_T%C3%A9vez",
+      "description": "Ex attaccante argentino della Juventus e del Boca Juniors, saluta il calcio con una partita alla Bombonera raccontata il 21 dicembre.",
+      "description_source": "openai",
+      "image_filename": "Carlos_Tevez_with_Argentina_November_2014_(cropped).jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Carlos_Tevez_with_Argentina_November_2014_%28cropped%29.jpg/1280px-Carlos_Tevez_with_Argentina_November_2014_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "image_commons_url": "https://commons.wikimedia.org/wiki/File:Carlos_Tevez_with_Argentina_November_2014_(cropped).jpg",
+      "image_license": "CC BY-SA 4.0",
+      "image_copyrighted": "True",
+      "description_model": "gpt-6.1-terra"
+    },
+    {
+      "rank": 14,
+      "article": "Il_buono,_il_brutto,_il_cattivo",
+      "views": 52504,
+      "daily_views": [
+        {
+          "date": "2026-12-21",
+          "views": 0
+        },
+        {
+          "date": "2026-12-22",
+          "views": 0
+        },
+        {
+          "date": "2026-12-23",
+          "views": 31936
+        },
+        {
+          "date": "2026-12-24",
+          "views": 10544
+        },
+        {
+          "date": "2026-12-25",
+          "views": 4400
+        },
+        {
+          "date": "2026-12-26",
+          "views": 3208
+        },
+        {
+          "date": "2026-12-27",
+          "views": 2416
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=Il%20buono%2C%20il%20brutto%2C%20il%20cattivo&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/21/2026,cd_max:12/27/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-21&end=2026-12-27&pages=Il_buono%2C_il_brutto%2C_il_cattivo",
+      "article_url": "https://it.wikipedia.org/wiki/Il_buono%2C_il_brutto%2C_il_cattivo",
+      "description": "Il film di Sergio Leone compie 60 anni il 23 dicembre, giorno in cui viene diffusa la notizia della morte del protagonista Clint Eastwood.",
+      "description_source": "openai",
+      "image_filename": "Il_buono_il_brutto_e_il_cattivo-triello.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/it/thumb/d/d8/Il_buono_il_brutto_e_il_cattivo-triello.jpg/1280px-Il_buono_il_brutto_e_il_cattivo-triello.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "image_commons_url": "https://commons.wikimedia.org/wiki/File:Il_buono_il_brutto_e_il_cattivo-triello.jpg",
+      "image_license": "",
+      "image_copyrighted": "",
+      "description_model": "gpt-6.1-terra"
+    },
+    {
+      "rank": 15,
+      "article": "Ultimo_(cantautore)",
+      "views": 51426,
+      "daily_views": [
+        {
+          "date": "2026-12-21",
+          "views": 593
+        },
+        {
+          "date": "2026-12-22",
+          "views": 561
+        },
+        {
+          "date": "2026-12-23",
+          "views": 0
+        },
+        {
+          "date": "2026-12-24",
+          "views": 0
+        },
+        {
+          "date": "2026-12-25",
+          "views": 0
+        },
+        {
+          "date": "2026-12-26",
+          "views": 1001
+        },
+        {
+          "date": "2026-12-27",
+          "views": 49271
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=Ultimo%20%28cantautore%29&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/21/2026,cd_max:12/27/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-21&end=2026-12-27&pages=Ultimo_(cantautore)",
+      "article_url": "https://it.wikipedia.org/wiki/Ultimo_(cantautore)",
+      "description": "Cantautore italiano, il suo concerto Ultimo - Tutto. Live a Tor Vergata va in onda il 27 dicembre su Rai 1.",
+      "description_source": "openai",
+      "image_filename": "UltimoIMG_4813_(cropped).JPG",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/UltimoIMG_4813_%28cropped%29.JPG?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "image_commons_url": "https://commons.wikimedia.org/wiki/File:UltimoIMG_4813_(cropped).JPG",
+      "image_license": "CC BY-SA 4.0",
+      "image_copyrighted": "True",
+      "description_model": "gpt-6.1-terra"
+    },
+    {
+      "rank": 16,
+      "article": "Società_Sportiva_Lazio",
+      "views": 51317,
+      "daily_views": [
+        {
+          "date": "2026-12-21",
+          "views": 2552
+        },
+        {
+          "date": "2026-12-22",
+          "views": 21070
+        },
+        {
+          "date": "2026-12-23",
+          "views": 18222
+        },
+        {
+          "date": "2026-12-24",
+          "views": 3901
+        },
+        {
+          "date": "2026-12-25",
+          "views": 2235
+        },
+        {
+          "date": "2026-12-26",
+          "views": 1864
+        },
+        {
+          "date": "2026-12-27",
+          "views": 1473
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=Societ%C3%A0%20Sportiva%20Lazio&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/21/2026,cd_max:12/27/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-21&end=2026-12-27&pages=Societ%C3%A0_Sportiva_Lazio",
+      "article_url": "https://it.wikipedia.org/wiki/Societ%C3%A0_Sportiva_Lazio",
+      "description": "Il 22 dicembre vince la Supercoppa italiana battendo l'Inter 2-1 con una doppietta di Gustav Isaksen.",
+      "description_source": "openai",
+      "image_filename": "Stemma_della_Società_Sportiva_Lazio.svg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/it/thumb/6/62/Stemma_della_Societ%C3%A0_Sportiva_Lazio.svg/1280px-Stemma_della_Societ%C3%A0_Sportiva_Lazio.svg.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "image_commons_url": "https://commons.wikimedia.org/wiki/File:Stemma_della_Societ%C3%A0_Sportiva_Lazio.svg",
+      "image_license": "",
+      "image_copyrighted": "",
+      "description_model": "gpt-6.1-terra"
+    },
+    {
+      "rank": 17,
+      "article": "Riccardo_Pizzuti",
+      "views": 51299,
+      "daily_views": [
+        {
+          "date": "2026-12-21",
+          "views": 0
+        },
+        {
+          "date": "2026-12-22",
+          "views": 0
+        },
+        {
+          "date": "2026-12-23",
+          "views": 0
+        },
+        {
+          "date": "2026-12-24",
+          "views": 23446
+        },
+        {
+          "date": "2026-12-25",
+          "views": 17413
+        },
+        {
+          "date": "2026-12-26",
+          "views": 7657
+        },
+        {
+          "date": "2026-12-27",
+          "views": 2783
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=Riccardo%20Pizzuti&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/21/2026,cd_max:12/27/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-21&end=2026-12-27&pages=Riccardo_Pizzuti",
+      "article_url": "https://it.wikipedia.org/wiki/Riccardo_Pizzuti",
+      "description": "Attore e stuntman, noto per i ruoli da cattivo nei film di Bud Spencer e Terence Hill, muore a 91 anni; la notizia emerge il 24 dicembre.",
+      "description_source": "openai",
+      "image_filename": "Comic_Con_Germany_2018_by-RaBoe_162_-_Riccardo_Pizzuti_(headshot).jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Comic_Con_Germany_2018_by-RaBoe_162_-_Riccardo_Pizzuti_%28headshot%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "image_commons_url": "https://commons.wikimedia.org/wiki/File:Comic_Con_Germany_2018_by-RaBoe_162_-_Riccardo_Pizzuti_(headshot).jpg",
+      "image_license": "CC BY-SA 3.0 de",
+      "image_copyrighted": "True",
+      "description_model": "gpt-6.1-terra"
+    },
+    {
+      "rank": 18,
+      "article": "Omicidio_di_JonBenét_Ramsey",
+      "views": 50228,
+      "daily_views": [
+        {
+          "date": "2026-12-21",
+          "views": 11082
+        },
+        {
+          "date": "2026-12-22",
+          "views": 9244
+        },
+        {
+          "date": "2026-12-23",
+          "views": 7283
+        },
+        {
+          "date": "2026-12-24",
+          "views": 4861
+        },
+        {
+          "date": "2026-12-25",
+          "views": 4332
+        },
+        {
+          "date": "2026-12-26",
+          "views": 6607
+        },
+        {
+          "date": "2026-12-27",
+          "views": 6819
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=Omicidio%20di%20JonBen%C3%A9t%20Ramsey&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/21/2026,cd_max:12/27/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-21&end=2026-12-27&pages=Omicidio_di_JonBen%C3%A9t_Ramsey",
+      "article_url": "https://it.wikipedia.org/wiki/Omicidio_di_JonBen%C3%A9t_Ramsey",
+      "description": "Il delitto irrisolto del 1996 è raccontato in una serie su Netflix dal 10 dicembre. Il 25 dicembre ricorre il trentesimo anniversario.",
+      "description_source": "openai",
+      "image_filename": "JonBenét_Ramsey_grave.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/05/JonBen%C3%A9t_Ramsey_grave.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "image_commons_url": "https://commons.wikimedia.org/wiki/File:JonBen%C3%A9t_Ramsey_grave.jpg",
+      "image_license": "CC BY-SA 3.0",
+      "image_copyrighted": "True",
+      "description_model": "gpt-6.1-terra"
+    },
+    {
+      "rank": 19,
+      "article": "Dune_-_Parte_tre",
+      "views": 48063,
+      "daily_views": [
+        {
+          "date": "2026-12-21",
+          "views": 10533
+        },
+        {
+          "date": "2026-12-22",
+          "views": 7417
+        },
+        {
+          "date": "2026-12-23",
+          "views": 6250
+        },
+        {
+          "date": "2026-12-24",
+          "views": 4607
+        },
+        {
+          "date": "2026-12-25",
+          "views": 4419
+        },
+        {
+          "date": "2026-12-26",
+          "views": 6698
+        },
+        {
+          "date": "2026-12-27",
+          "views": 8139
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=Dune%20-%20Parte%20tre&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/21/2026,cd_max:12/27/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-21&end=2026-12-27&pages=Dune_-_Parte_tre",
+      "article_url": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre",
+      "description": "Film di Denis Villeneuve, è al cinema dal 16 dicembre e resta in classifica per la seconda settimana.",
+      "description_source": "openai",
+      "image_filename": "Dune_part_three_title_with_orange_awesome_background.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Dune_part_three_title_with_orange_awesome_background.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "image_commons_url": "https://commons.wikimedia.org/wiki/File:Dune_part_three_title_with_orange_awesome_background.jpg",
+      "image_license": "Public domain",
+      "image_copyrighted": "False",
+      "description_model": "gpt-6.1-terra"
+    },
+    {
+      "rank": 20,
+      "article": "Chrīstos_Mandas",
+      "views": 47609,
+      "daily_views": [
+        {
+          "date": "2026-12-21",
+          "views": 0
+        },
+        {
+          "date": "2026-12-22",
+          "views": 17815
+        },
+        {
+          "date": "2026-12-23",
+          "views": 21570
+        },
+        {
+          "date": "2026-12-24",
+          "views": 4629
+        },
+        {
+          "date": "2026-12-25",
+          "views": 2298
+        },
+        {
+          "date": "2026-12-26",
+          "views": 1297
+        },
+        {
+          "date": "2026-12-27",
+          "views": 0
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=Chr%C4%ABstos%20Mandas&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/21/2026,cd_max:12/27/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-21&end=2026-12-27&pages=Chr%C4%ABstos_Mandas",
+      "article_url": "https://it.wikipedia.org/wiki/Chr%C4%ABstos_Mandas",
+      "description": "Portiere greco della Lazio, il 22 dicembre vince la Supercoppa italiana nella finale contro l'Inter.",
+      "description_source": "openai",
+      "image_filename": "Christos_Mandas.png",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Christos_Mandas.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "image_commons_url": "https://commons.wikimedia.org/wiki/File:Christos_Mandas.png",
+      "image_license": "CC BY 4.0",
+      "image_copyrighted": "True",
+      "description_model": "gpt-6.1-terra"
+    },
+    {
+      "rank": 21,
+      "article": "Gustav_Isaksen",
+      "views": 45876,
+      "daily_views": [
+        {
+          "date": "2026-12-21",
+          "views": 0
+        },
+        {
+          "date": "2026-12-22",
+          "views": 23282
+        },
+        {
+          "date": "2026-12-23",
+          "views": 17710
+        },
+        {
+          "date": "2026-12-24",
+          "views": 3368
+        },
+        {
+          "date": "2026-12-25",
+          "views": 1516
+        },
+        {
+          "date": "2026-12-26",
+          "views": 0
+        },
+        {
+          "date": "2026-12-27",
+          "views": 0
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=Gustav%20Isaksen&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/21/2026,cd_max:12/27/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-21&end=2026-12-27&pages=Gustav_Isaksen",
+      "article_url": "https://it.wikipedia.org/wiki/Gustav_Isaksen",
+      "description": "Attaccante danese della Lazio, il 22 dicembre segna la doppietta decisiva contro l'Inter in Supercoppa italiana.",
+      "description_source": "openai",
+      "image_filename": "",
+      "image_url": "",
+      "image_commons_url": "",
+      "image_license": "",
+      "image_copyrighted": "",
+      "description_model": "gpt-6.1-terra"
+    },
+    {
+      "rank": 22,
+      "article": "Bentornati_al_Sud",
+      "views": 44920,
+      "daily_views": [
+        {
+          "date": "2026-12-21",
+          "views": 1510
+        },
+        {
+          "date": "2026-12-22",
+          "views": 1537
+        },
+        {
+          "date": "2026-12-23",
+          "views": 1106
+        },
+        {
+          "date": "2026-12-24",
+          "views": 1965
+        },
+        {
+          "date": "2026-12-25",
+          "views": 9565
+        },
+        {
+          "date": "2026-12-26",
+          "views": 15618
+        },
+        {
+          "date": "2026-12-27",
+          "views": 13619
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=Bentornati%20al%20Sud&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/21/2026,cd_max:12/27/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-21&end=2026-12-27&pages=Bentornati_al_Sud",
+      "article_url": "https://it.wikipedia.org/wiki/Bentornati_al_Sud",
+      "description": "Film di Luca Miniero con Claudio Bisio e Alessandro Siani, esce al cinema il 25 dicembre.",
+      "description_source": "openai",
+      "image_filename": "Bentornati_al_Sud.jpeg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/it/thumb/3/35/Bentornati_al_Sud.jpeg/1280px-Bentornati_al_Sud.jpeg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "image_commons_url": "https://commons.wikimedia.org/wiki/File:Bentornati_al_Sud.jpeg",
+      "image_license": "",
+      "image_copyrighted": "",
+      "description_model": "gpt-6.1-terra"
+    },
+    {
+      "rank": 23,
+      "article": "Max_Pezzali",
+      "views": 44539,
+      "daily_views": [
+        {
+          "date": "2026-12-21",
+          "views": 13766
+        },
+        {
+          "date": "2026-12-22",
+          "views": 5164
+        },
+        {
+          "date": "2026-12-23",
+          "views": 2879
+        },
+        {
+          "date": "2026-12-24",
+          "views": 2370
+        },
+        {
+          "date": "2026-12-25",
+          "views": 2357
+        },
+        {
+          "date": "2026-12-26",
+          "views": 3365
+        },
+        {
+          "date": "2026-12-27",
+          "views": 14638
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=Max%20Pezzali&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/21/2026,cd_max:12/27/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-21&end=2026-12-27&pages=Max_Pezzali",
+      "article_url": "https://it.wikipedia.org/wiki/Max_Pezzali",
+      "description": "Cantautore italiano ed ex voce degli 883, a dicembre tiene una serie di concerti all'Unipol Dome di Milano.",
+      "description_source": "openai",
+      "image_filename": "Max_Pezzali_at_Cartoomics_2013-1_(cropped).jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Max_Pezzali_at_Cartoomics_2013-1_%28cropped%29.jpg/1280px-Max_Pezzali_at_Cartoomics_2013-1_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "image_commons_url": "https://commons.wikimedia.org/wiki/File:Max_Pezzali_at_Cartoomics_2013-1_(cropped).jpg",
+      "image_license": "CC BY-SA 3.0",
+      "image_copyrighted": "True",
+      "description_model": "gpt-6.1-terra"
+    },
+    {
+      "rank": 24,
+      "article": "883_(gruppo_musicale)",
+      "views": 42733,
+      "daily_views": [
+        {
+          "date": "2026-12-21",
+          "views": 10753
+        },
+        {
+          "date": "2026-12-22",
+          "views": 4445
+        },
+        {
+          "date": "2026-12-23",
+          "views": 2676
+        },
+        {
+          "date": "2026-12-24",
+          "views": 2221
+        },
+        {
+          "date": "2026-12-25",
+          "views": 2333
+        },
+        {
+          "date": "2026-12-26",
+          "views": 3237
+        },
+        {
+          "date": "2026-12-27",
+          "views": 17068
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=883%20%28gruppo%20musicale%29&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/21/2026,cd_max:12/27/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-21&end=2026-12-27&pages=883_(gruppo_musicale)",
+      "article_url": "https://it.wikipedia.org/wiki/883_(gruppo_musicale)",
+      "description": "Gruppo fondato da Max Pezzali e Mauro Repetto; il picco è forse legato ai concerti di Pezzali a Milano nel mese di dicembre.",
+      "description_source": "openai",
+      "image_filename": "Pezzali_Repetto.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/it/9/93/Pezzali_Repetto.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "image_commons_url": "https://commons.wikimedia.org/wiki/File:Pezzali_Repetto.jpg",
+      "image_license": "",
+      "image_copyrighted": "",
+      "description_model": "gpt-6.1-terra"
+    },
+    {
+      "rank": 25,
+      "article": "Michael_Jackson",
+      "views": 42399,
+      "daily_views": [
+        {
+          "date": "2026-12-21",
+          "views": 697
+        },
+        {
+          "date": "2026-12-22",
+          "views": 2059
+        },
+        {
+          "date": "2026-12-23",
+          "views": 1730
+        },
+        {
+          "date": "2026-12-24",
+          "views": 1715
+        },
+        {
+          "date": "2026-12-25",
+          "views": 13560
+        },
+        {
+          "date": "2026-12-26",
+          "views": 14696
+        },
+        {
+          "date": "2026-12-27",
+          "views": 7942
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=Michael%20Jackson&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/21/2026,cd_max:12/27/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-21&end=2026-12-27&pages=Michael_Jackson",
+      "article_url": "https://it.wikipedia.org/wiki/Michael_Jackson",
+      "description": "Cantante statunitense morto nel 2009, il picco è forse legato alla prima TV natalizia del biopic Michael, annunciata il 25 dicembre.",
+      "description_source": "openai",
+      "image_filename": "Michael_Jackson_1983_(3x4_cropped).jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Michael_Jackson_1983_%283x4_cropped%29.jpg/1280px-Michael_Jackson_1983_%283x4_cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "image_commons_url": "https://commons.wikimedia.org/wiki/File:Michael_Jackson_1983_(3x4_cropped).jpg",
+      "image_license": "Public domain",
+      "image_copyrighted": "False",
+      "description_model": "gpt-6.1-terra"
+    },
+    {
+      "rank": 26,
+      "article": "Il_Volo_(gruppo_musicale)",
+      "views": 42250,
+      "daily_views": [
+        {
+          "date": "2026-12-21",
+          "views": 0
+        },
+        {
+          "date": "2026-12-22",
+          "views": 0
+        },
+        {
+          "date": "2026-12-23",
+          "views": 0
+        },
+        {
+          "date": "2026-12-24",
+          "views": 17859
+        },
+        {
+          "date": "2026-12-25",
+          "views": 12483
+        },
+        {
+          "date": "2026-12-26",
+          "views": 10136
+        },
+        {
+          "date": "2026-12-27",
+          "views": 1772
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=Il%20Volo%20%28gruppo%20musicale%29&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/21/2026,cd_max:12/27/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-21&end=2026-12-27&pages=Il_Volo_(gruppo_musicale)",
+      "article_url": "https://it.wikipedia.org/wiki/Il_Volo_(gruppo_musicale)",
+      "description": "Trio musicale italiano, il suo concerto Il Volo - Christmas Night va in onda il 24 dicembre su Canale 5, con replica il 26.",
+      "description_source": "openai",
+      "image_filename": "20150517_ESC_2015_Il_Volo_0752.jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/20150517_ESC_2015_Il_Volo_0752.jpg/1280px-20150517_ESC_2015_Il_Volo_0752.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "image_commons_url": "https://commons.wikimedia.org/wiki/File:20150517_ESC_2015_Il_Volo_0752.jpg",
+      "image_license": "CC BY 4.0",
+      "image_copyrighted": "True",
+      "description_model": "gpt-6.1-terra"
+    },
+    {
+      "rank": 27,
+      "article": "Million_Dollar_Baby",
+      "views": 40468,
+      "daily_views": [
+        {
+          "date": "2026-12-21",
+          "views": 0
+        },
+        {
+          "date": "2026-12-22",
+          "views": 0
+        },
+        {
+          "date": "2026-12-23",
+          "views": 18651
+        },
+        {
+          "date": "2026-12-24",
+          "views": 10098
+        },
+        {
+          "date": "2026-12-25",
+          "views": 4732
+        },
+        {
+          "date": "2026-12-26",
+          "views": 3982
+        },
+        {
+          "date": "2026-12-27",
+          "views": 3005
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=Million%20Dollar%20Baby&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/21/2026,cd_max:12/27/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-21&end=2026-12-27&pages=Million_Dollar_Baby",
+      "article_url": "https://it.wikipedia.org/wiki/Million_Dollar_Baby",
+      "description": "Film del 2004 diretto e interpretato da Clint Eastwood, la cui morte viene riportata il 23 dicembre.",
+      "description_source": "openai",
+      "image_filename": "Million_Dollar_Baby.png",
+      "image_url": "https://upload.wikimedia.org/wikipedia/it/6/66/Million_Dollar_Baby.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "image_commons_url": "https://commons.wikimedia.org/wiki/File:Million_Dollar_Baby.png",
+      "image_license": "",
+      "image_copyrighted": "",
+      "description_model": "gpt-6.1-terra"
+    },
+    {
+      "rank": 28,
+      "article": "Film_del_Marvel_Cinematic_Universe",
+      "views": 39785,
+      "daily_views": [
+        {
+          "date": "2026-12-21",
+          "views": 7301
+        },
+        {
+          "date": "2026-12-22",
+          "views": 5982
+        },
+        {
+          "date": "2026-12-23",
+          "views": 5589
+        },
+        {
+          "date": "2026-12-24",
+          "views": 4538
+        },
+        {
+          "date": "2026-12-25",
+          "views": 4329
+        },
+        {
+          "date": "2026-12-26",
+          "views": 5666
+        },
+        {
+          "date": "2026-12-27",
+          "views": 6380
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=Film%20del%20Marvel%20Cinematic%20Universe&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/21/2026,cd_max:12/27/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-21&end=2026-12-27&pages=Film_del_Marvel_Cinematic_Universe",
+      "article_url": "https://it.wikipedia.org/wiki/Film_del_Marvel_Cinematic_Universe",
+      "description": "Il 16 dicembre esce al cinema Avengers: Doomsday, 39º film del Marvel Cinematic Universe.",
+      "description_source": "openai",
+      "image_filename": "Symbol_from_Marvel's_The_Avengers_logo.svg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Symbol_from_Marvel%27s_The_Avengers_logo.svg/1280px-Symbol_from_Marvel%27s_The_Avengers_logo.svg.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "image_commons_url": "https://commons.wikimedia.org/wiki/File:Symbol_from_Marvel%27s_The_Avengers_logo.svg",
+      "image_license": "Public domain",
+      "image_copyrighted": "False",
+      "description_model": "gpt-6.1-terra"
+    },
+    {
+      "rank": 29,
+      "article": "I_ponti_di_Madison_County",
+      "views": 39080,
+      "daily_views": [
+        {
+          "date": "2026-12-21",
+          "views": 0
+        },
+        {
+          "date": "2026-12-22",
+          "views": 0
+        },
+        {
+          "date": "2026-12-23",
+          "views": 18510
+        },
+        {
+          "date": "2026-12-24",
+          "views": 9582
+        },
+        {
+          "date": "2026-12-25",
+          "views": 4907
+        },
+        {
+          "date": "2026-12-26",
+          "views": 3676
+        },
+        {
+          "date": "2026-12-27",
+          "views": 2405
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=I%20ponti%20di%20Madison%20County&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/21/2026,cd_max:12/27/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-21&end=2026-12-27&pages=I_ponti_di_Madison_County",
+      "article_url": "https://it.wikipedia.org/wiki/I_ponti_di_Madison_County",
+      "description": "Film del 1995 diretto e interpretato da Clint Eastwood, la cui morte viene riportata il 23 dicembre.",
+      "description_source": "openai",
+      "image_filename": "I_ponti_di_Madison_County_(1995).png",
+      "image_url": "https://upload.wikimedia.org/wikipedia/it/2/29/I_ponti_di_Madison_County_%281995%29.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "image_commons_url": "https://commons.wikimedia.org/wiki/File:I_ponti_di_Madison_County_(1995).png",
+      "image_license": "",
+      "image_copyrighted": "",
+      "description_model": "gpt-6.1-terra"
+    },
+    {
+      "rank": 30,
+      "article": "Martín_Palermo",
+      "views": 38766,
+      "daily_views": [
+        {
+          "date": "2026-12-21",
+          "views": 16123
+        },
+        {
+          "date": "2026-12-22",
+          "views": 8328
+        },
+        {
+          "date": "2026-12-23",
+          "views": 7146
+        },
+        {
+          "date": "2026-12-24",
+          "views": 4257
+        },
+        {
+          "date": "2026-12-25",
+          "views": 1859
+        },
+        {
+          "date": "2026-12-26",
+          "views": 1053
+        },
+        {
+          "date": "2026-12-27",
+          "views": 0
+        }
+      ],
+      "google_news_url": "https://www.google.it/search?q=Mart%C3%ADn%20Palermo&hl=it&gl=it&authuser=0&source=lnt&tbs=cdr:1,cd_min:12/21/2026,cd_max:12/27/2026&tbm=nws",
+      "pageviews_url": "https://pageviews.wmcloud.org/?project=it.wikipedia.org&platform=all-access&agent=user&redirects=0&start=2026-12-21&end=2026-12-27&pages=Mart%C3%ADn_Palermo",
+      "article_url": "https://it.wikipedia.org/wiki/Mart%C3%ADn_Palermo",
+      "description": "Ex attaccante argentino del Boca Juniors, partecipa alla partita d'addio di Carlos Tévez alla Bombonera, raccontata il 21 dicembre.",
+      "description_source": "openai",
+      "image_filename": "Everton_-_Unión_Española,_2018-04-28_-_Martín_Palermo_-_01_(cropped).jpg",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Everton_-_Uni%C3%B3n_Espa%C3%B1ola%2C_2018-04-28_-_Mart%C3%ADn_Palermo_-_01_%28cropped%29.jpg/1280px-Everton_-_Uni%C3%B3n_Espa%C3%B1ola%2C_2018-04-28_-_Mart%C3%ADn_Palermo_-_01_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "image_commons_url": "https://commons.wikimedia.org/wiki/File:Everton_-_Uni%C3%B3n_Espa%C3%B1ola%2C_2018-04-28_-_Mart%C3%ADn_Palermo_-_01_(cropped).jpg",
+      "image_license": "CC BY-SA 4.0",
+      "image_copyrighted": "True",
+      "description_model": "gpt-6.1-terra"
+    }
+  ]
+}
